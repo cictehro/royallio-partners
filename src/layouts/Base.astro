@@ -1,0 +1,17 @@
+---
+import '@fontsource-variable/instrument-sans';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+const {title,description}=Astro.props;
+const url=new URL(Astro.url.pathname,Astro.site).href;
+const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Websites, software, search, email and conversion work for businesses that want customers.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title><meta name="description" content={description}>
+<link rel="canonical" href={url}><link rel="sitemap" href="/sitemap-index.xml">
+<meta property="og:type" content="website"><meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={url}><meta property="og:site_name" content="Royallio Partners">
+<script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+</head><body><Header/><main><slot/></main><Footer/></body></html>

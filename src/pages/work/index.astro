@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cta from '../../components/Cta.astro';
+import ProjectRow from '../../components/ProjectRow.astro';
+import {getCollection} from 'astro:content';
+const all=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order);
+---
+<Base title="Work | Royallio Partners" description="Selected projects by Royallio Partners: an online shoe store, an AI agent dashboard, a live TV directory, a student marketplace and a passport index.">
+<section class="page"><div class="w"><h1>Work</h1><p class="lead" style="margin:28px 0 0">Five products we have designed and built, each shown with what it demonstrates.</p></div></section>
+<section><div class="w">{all.map((e,i)=><ProjectRow entry={e} reverse={i%2===1}/>)}</div></section>
+<Cta/>
+</Base>

@@ -1,0 +1,5 @@
+---
+const p=Astro.url.pathname;
+const items=[['/services','Services'],['/work','Work'],['/contact','Contact']];
+---
+<header><div class="w"><a class="logo" href="/">Royallio Partners</a><nav aria-label="Main">{items.map(([h,t])=><a href={h} aria-current={p.startsWith(h)?'page':undefined}>{t}</a>)}<a class="btn" href="/contact">Free audit</a></nav></div></header>

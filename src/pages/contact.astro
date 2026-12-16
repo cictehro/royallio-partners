@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import {contact} from '../config';
+---
+<Base title="Contact | Royallio Partners" description="Request a free audit of your website from Royallio Partners. Tell us the address and what you want the site to do.">
+<section class="page"><div class="w two">
+<div><h1>Request a free audit</h1><p class="lead">Tell us where your site is and what you want it to do. We come back with what we find.</p>
+<div class="steps" style="grid-template-columns:1fr;gap:28px"><div><h3>We review the site</h3><p>Structure, search, mobile behaviour and the path to getting in touch.</p></div><div><h3>You get the findings</h3><p>A plain list in the order we would fix it. They are yours either way.</p></div></div></div>
+<form id="audit-form" data-wa={contact.whatsapp} data-em={contact.email}><div><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+<div><label for="site">Your website address</label><input id="site" name="site" type="text" inputmode="url" autocomplete="url" required></div>
+<div><label for="goal">What do you want it to do?</label><textarea id="goal" name="goal" required></textarea></div>
+<div><button class="btn" type="submit">Send request</button></div><p id="status" role="status"></p></form>
+</div></section>
+<script>
+const f=document.getElementById('audit-form');
+const s=document.getElementById('status');
+if(f&&s){
+f.addEventListener('submit',e=>{
+e.preventDefault();
+const d=new FormData(f as HTMLFormElement);
+const wa=(f as HTMLElement).dataset.wa;
+const em=(f as HTMLElement).dataset.em;
+const t=`Hello Royallio Partners. I would like a free audit.\nName: ${d.get('name')}\nSite: ${d.get('site')}\nGoal: ${d.get('goal')}`;
+if(wa){window.open(`https://wa.me/${wa}?text=${encodeURIComponent(t)}`,'_blank','noopener')}
+else if(em){location.href=`mailto:${em}?subject=${encodeURIComponent('Free audit request')}&body=${encodeURIComponent(t)}`}
+else{s.textContent='Contact details are not set up yet.'}
+});
+}
+</script>
+</Base>

@@ -1,0 +1,8 @@
+---
+import {contact} from '../config';
+---
+<footer class="band"><div class="w">
+<div><p><strong>Royallio Partners</strong></p><p>Websites, software and digital growth, based in Kenya.</p></div>
+<div><p><strong>Company</strong></p><p><a href="/services">Services</a></p><p><a href="/work">Work</a></p><p><a href="/contact">Contact</a></p></div>
+<div><p><strong>Start here</strong></p><p><a href="/contact">Request a free audit</a></p>{contact.whatsapp&&<p><a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp</a></p>}{contact.email&&<p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>}</div>
+</div></footer>
