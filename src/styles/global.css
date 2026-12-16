@@ -126,3 +126,14 @@ form .btn{width:100%;padding:20px 34px}
 .top-pager{margin-bottom:56px}
 @media (max-width:900px){.hero .w,.contact{grid-template-columns:1fr}.panel{padding:40px 28px}.formcard{padding:8px 0 0}}
 @media (max-width:720px){.dnav{display:none}.menu{display:block}header .w{flex-wrap:nowrap}.faq-list summary{padding:22px;font-size:1.1rem;gap:16px}.faq-list details p{padding:0 22px 24px}.faq{gap:32px}footer .w{grid-template-columns:1fr 1fr;gap:44px 24px}footer .w>div:first-child{grid-column:1/-1}.f-base{margin-top:8px}footer{padding:72px 0 40px}.f-brand{font-size:1.7rem}.pager{grid-template-columns:1fr 1fr}.pager p{order:-1;grid-column:1/-1;text-align:center}.pbtn{padding:16px 18px}.hero{padding:24px 0 72px}}
+.faq-list summary{user-select:none;-webkit-user-select:none}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:20px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px;margin:0 0 80px}
+.gallery img{width:100%;height:auto;display:block;border-radius:16px}
+#lb{border:0;padding:24px;background:transparent;width:100vw;height:100dvh;max-width:none;max-height:none}
+#lb[open]{display:grid;place-items:center;animation:lbin .2s ease-out}
+#lb::backdrop{background:rgb(11 10 9/.92)}
+#lb img{max-width:100%;max-height:calc(100dvh - 96px);width:auto;height:auto;border-radius:12px;cursor:zoom-out}
+.lb-x{position:fixed;top:20px;right:24px;background:rgb(246 243 236/.14);color:#F6F3EC;border:0;border-radius:8px;padding:12px 20px;font-family:inherit;font-weight:700;font-size:1rem;cursor:pointer}
+body:has(#lb[open]){overflow:hidden}
+@keyframes lbin{from{opacity:0}}

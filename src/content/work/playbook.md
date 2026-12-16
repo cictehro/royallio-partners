@@ -1,6 +1,6 @@
 ---
 title: "PromptPlaybook"
-order: 3
+order: 4
 summary: "An AI-powered reading platform for psychologically driven books, with a library, genres and four languages."
 demonstrates: "Editorial typography and a light and dark theme working as one identity."
 cover: ../../assets/playbook.jpg

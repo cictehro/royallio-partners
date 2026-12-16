@@ -1,6 +1,6 @@
 ---
 title: "CMPS"
-order: 5
+order: 6
 summary: "An electronics storefront that ships internationally, with search, twelve categories, a promotional carousel and flash deals."
 demonstrates: "Ecommerce structure at scale: search, categories, promotions and a clear path to purchase."
 cover: ../../assets/shop.jpg

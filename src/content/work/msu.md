@@ -1,6 +1,6 @@
 ---
 title: "MSU Joint"
-order: 7
+order: 8
 summary: "A student marketplace for Maseno University, built around browsing products and reaching sellers by WhatsApp or phone."
 demonstrates: "A marketplace designed for a specific community and the channels it already uses."
 cover: ../../assets/msu.jpg

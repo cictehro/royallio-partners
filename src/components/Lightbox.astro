@@ -1,0 +1,7 @@
+<dialog id="lb" aria-label="Image viewer"><button type="button" class="lb-x">Close</button><img alt=""></dialog>
+<script>
+const d=document.getElementById('lb') as HTMLDialogElement;
+const im=d.querySelector('img') as HTMLImageElement;
+document.querySelectorAll<HTMLElement>('.zoom').forEach(b=>b.addEventListener('click',()=>{im.src=b.dataset.full??'';im.alt=b.dataset.alt??'';d.showModal()}));
+d.addEventListener('click',()=>d.close());
+</script>

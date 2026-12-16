@@ -33,4 +33,29 @@ const featured=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.ord
 <details><summary>Where do you work?</summary><p>We are based in Kenya and work with clients anywhere.</p></details>
 </div></div></div></section>
 <Cta/>
+<script>
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll<HTMLDetailsElement>('.faq-list details').forEach(el=>{
+const body=el.querySelector('p') as HTMLElement;
+const sum=el.querySelector('summary') as HTMLElement;
+let anim:Animation|null=null;
+sum.addEventListener('click',e=>{
+e.preventDefault();
+if(reduce){el.open=!el.open;return}
+anim?.cancel();
+body.style.overflow='hidden';
+const pb=getComputedStyle(body).paddingBottom;
+if(!el.open){
+el.open=true;
+const h=body.offsetHeight;
+anim=body.animate([{height:'0px',paddingBottom:'0px',opacity:0},{height:`${h}px`,paddingBottom:pb,opacity:1}],{duration:320,easing:'ease-out'});
+anim.onfinish=()=>{anim=null;body.style.overflow=''};
+}else{
+const h=body.offsetHeight;
+anim=body.animate([{height:`${h}px`,paddingBottom:pb,opacity:1},{height:'0px',paddingBottom:'0px',opacity:0}],{duration:260,easing:'ease-in'});
+anim.onfinish=()=>{anim=null;el.open=false;body.style.overflow=''};
+}
+});
+});
+</script>
 </Base>

@@ -1,0 +1,17 @@
+---
+title: "Royallio Financial Intelligence"
+order: 2
+summary: "A financial intelligence platform for African and global markets, with a live ticker, a stock screener and AI-generated market signals."
+demonstrates: "Data-dense interface design: live figures, filters and tables built to be scanned quickly."
+cover: ../../assets/financial.jpg
+alt: "Royallio Financial Intelligence landing page with live markets panel"
+gallery:
+  - src: ../../assets/financial-screener.jpg
+    alt: "Royallio Financial Intelligence stock screener with filters and results table"
+---
+
+A live ticker runs across the top of the site. The hero panel lists index levels for Nairobi, Johannesburg, Cairo and Lagos, alongside Bitcoin and gold, with an AI signal line beneath.
+
+The screener filters securities by exchange, sector, market capitalisation, price to earnings and dividend. Results show price, change, market capitalisation, sector, a buy, hold, watch or sell signal, and a trend line for each security.
+
+The interface is offered in six languages: English, French, Swahili, Arabic, Portuguese and Hausa.
