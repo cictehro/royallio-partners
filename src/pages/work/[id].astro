@@ -3,18 +3,20 @@ import {Image} from 'astro:assets';
 import {getCollection,render} from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
+import Pager from '../../components/Pager.astro';
 export async function getStaticPaths(){
 const all=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order);
-return all.map((entry,i)=>({params:{id:entry.id},props:{entry,next:all[(i+1)%all.length]}}));
+const n=all.length;
+return all.map((entry,i)=>({params:{id:entry.id},props:{entry,prev:all[(i+n-1)%n],next:all[(i+1)%n],index:i,total:n}}));
 }
-const {entry,next}=Astro.props;
+const {entry,prev,next,index,total}=Astro.props;
 const {Content}=await render(entry);
 const d=entry.data;
 ---
 <Base title={`${d.title} | Royallio Partners`} description={d.summary}>
-<section class="page"><div class="w"><a class="back" href="/work">All work</a><h1>{d.title}</h1><p class="lead" style="margin:28px 0 0">{d.summary}</p></div></section>
+<section class="page"><div class="w"><div class="top-pager"><Pager prev={prev} next={next} index={index} total={total}/></div><h1>{d.title}</h1><p class="lead" style="margin:28px 0 0">{d.summary}</p></div></section>
 <section style="padding-top:24px"><div class="w"><Image class="cover" src={d.cover} alt={d.alt} widths={[640,960,1400,1920]} sizes="(max-width: 1320px) 100vw, 1240px" loading="eager"/>
-<div class="two" style="margin-top:80px"><div><h2>What it demonstrates</h2><p class="lead" style="margin:0">{d.demonstrates}</p></div><div class="prose"><Content/></div></div>
-<p class="next"><a class="alt" href={`/work/${next.id}`}>Next: {next.data.title}</a></p></div></section>
+<div class="two" style="margin:80px 0"><div><h2>What it demonstrates</h2><p class="lead" style="margin:0">{d.demonstrates}</p></div><div class="prose"><Content/></div></div>
+<Pager prev={prev} next={next} index={index} total={total}/></div></section>
 <Cta/>
 </Base>

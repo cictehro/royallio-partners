@@ -1,6 +1,6 @@
 ---
 title: "Passe"
-order: 5
+order: 8
 summary: "A passport and mobility index with a world visa map, rankings and country comparison."
 demonstrates: "Turning dense data into pages people can read and compare."
 cover: ../../assets/passe.jpg
