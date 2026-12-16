@@ -23,13 +23,12 @@ const featured=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.ord
 <section class="band"><div class="w"><h2>Selected work</h2><p class="sub">Products we have designed and built, each shown with what it demonstrates.</p>{featured.map((e,i)=><ProjectRow entry={e} reverse={i%2===1}/>)}<p style="margin:0"><a class="alt" href="/work">All five projects</a></p></div></section>
 <section><div class="w"><h2>How it starts</h2><p class="sub">No pitch deck and no long proposal first. We start with your site.</p>
 <div class="steps"><div><h3>You send your site</h3><p>Share the address and tell us what the site should be doing for the business.</p></div><div><h3>We audit it</h3><p>You receive a plain list of what is holding it back, in the order we would fix it.</p></div><div><h3>We agree the work</h3><p>If you want us to do it, you get a written scope and price before anything begins.</p></div></div></div></section>
-<section class="band"><div class="w"><h2>Questions</h2><p class="sub">The ones people ask before they send us their site.</p>
-<details><summary>What does the audit cover?</summary><p>How the site is built, how it shows up in search, how it behaves on a phone and what stops a visitor from getting in touch. You get the findings in plain language.</p></details>
+<section class="band"><div class="w"><div class="faq"><div><h2>Questions</h2><p class="sub">The ones people ask before they send us their site.</p></div><div class="faq-list"><details><summary>What does the audit cover?</summary><p>How the site is built, how it shows up in search, how it behaves on a phone and what stops a visitor from getting in touch. You get the findings in plain language.</p></details>
 <details><summary>Do I have to hire you afterwards?</summary><p>No. The findings are yours either way.</p></details>
 <details><summary>How is the work priced?</summary><p>Each project is scoped first. You see the scope and the price in writing before anything starts.</p></details>
 <details><summary>Can you work on a site someone else built?</summary><p>Yes. The audit starts from what exists, and we say plainly whether it should be improved or rebuilt.</p></details>
 <details><summary>Do you build software as well as websites?</summary><p>Yes. Dashboards, marketplaces and directories are part of our work, and the Work page shows examples.</p></details>
 <details><summary>Where do you work?</summary><p>We are based in Kenya and work with clients anywhere.</p></details>
-</div></section>
+</div></div></div></section>
 <Cta/>
 </Base>

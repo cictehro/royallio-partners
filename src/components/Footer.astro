@@ -1,8 +1,10 @@
 ---
 import {contact} from '../config';
+const year=new Date().getFullYear();
 ---
 <footer class="band"><div class="w">
-<div><p><strong>Royallio Partners</strong></p><p>Websites, software and digital growth, based in Kenya.</p></div>
-<div><p><strong>Company</strong></p><p><a href="/services">Services</a></p><p><a href="/work">Work</a></p><p><a href="/contact">Contact</a></p></div>
-<div><p><strong>Start here</strong></p><p><a href="/contact">Request a free audit</a></p>{contact.whatsapp&&<p><a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp</a></p>}{contact.email&&<p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>}</div>
+<div><p class="f-brand">Royallio Partners</p><p class="f-tag">Websites, software and digital growth, based in Kenya.</p></div>
+<div><h4>Company</h4><ul><li><a href="/services">Services</a></li><li><a href="/work">Work</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div><h4>Start here</h4><ul><li><a href="/contact">Request a free audit</a></li>{contact.whatsapp&&<li><a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp</a></li>}{contact.email&&<li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}</ul></div>
+<p class="f-base">© {year} Royallio Partners. All rights reserved.</p>
 </div></footer>
