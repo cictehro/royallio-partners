@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 const {title,description}=Astro.props;
 const url=new URL(Astro.url.pathname,Astro.site).href;
-const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Websites, software, search, email and conversion work for businesses that want customers.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
+const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Digital growth agency in Kenya: search, social, email, conversion work, websites and software that turn visibility into revenue.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
 ---
 <!doctype html>
 <html lang="en"><head>
