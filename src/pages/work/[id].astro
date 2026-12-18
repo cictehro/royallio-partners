@@ -20,7 +20,7 @@ const fulls=await Promise.all(shots.map(s=>getImage({src:s.src,width:1920,format
 <section class="page"><div class="w"><div class="top-pager"><Pager prev={prev} next={next} index={index} total={total}/></div><h1>{d.title}</h1><p class="lead" style="margin:28px 0 0">{d.summary}</p></div></section>
 <section style="padding-top:24px"><div class="w">
 <button class="zoom" type="button" data-full={fulls[0].src} data-alt={shots[0].alt} aria-label={`Enlarge image: ${shots[0].alt}`}><Image class="cover" src={shots[0].src} alt={shots[0].alt} widths={[640,960,1400,1920]} sizes="(max-width: 1320px) 100vw, 1240px" loading="eager"/></button>
-<div class="two" style="margin:80px 0"><div><h2>What it demonstrates</h2><p class="lead" style="margin:0">{d.demonstrates}</p></div><div class="prose"><Content/></div></div>
+<div class="two" style="margin:80px 0"><div><h2>What it shows</h2><p class="lead" style="margin:0">{d.demonstrates}</p></div><div class="prose"><Content/></div></div>
 {shots.length>1&&<div class="gallery">{shots.slice(1).map((s,i)=><button class="zoom" type="button" data-full={fulls[i+1].src} data-alt={s.alt} aria-label={`Enlarge image: ${s.alt}`}><Image src={s.src} alt={s.alt} widths={[640,960,1400]} sizes="(max-width: 900px) 100vw, 1240px" loading="lazy"/></button>)}</div>}
 <Pager prev={prev} next={next} index={index} total={total}/></div></section>
 <Cta/>

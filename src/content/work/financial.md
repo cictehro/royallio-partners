@@ -1,8 +1,8 @@
 ---
 title: "Royallio Financial Intelligence"
 order: 2
-summary: "A financial intelligence platform for African and global markets, with a live ticker, a stock screener and AI-generated market signals."
-demonstrates: "Data-dense interface design: live figures, filters and tables built to be scanned quickly."
+summary: "A markets platform with a live ticker, a stock screener and AI market signals."
+demonstrates: "Dense data, made quick to scan."
 cover: ../../assets/financial.jpg
 alt: "Royallio Financial Intelligence landing page with live markets panel"
 gallery:

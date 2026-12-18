@@ -1,8 +1,8 @@
 ---
 title: "Marble"
 order: 5
-summary: "A dashboard for deploying and managing AI agents, with a marketplace, team roles and a help centre."
-demonstrates: "Software development: accounts, permissions and a dense interface kept readable."
+summary: "A dashboard for deploying AI agents, with a marketplace and team roles."
+demonstrates: "Accounts, permissions and dense screens kept readable."
 cover: ../../assets/marble.jpg
 alt: "Marble AI agent dashboard"
 ---

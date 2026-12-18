@@ -9,27 +9,30 @@ import ProjectRow from '../components/ProjectRow.astro';
 import {getCollection} from 'astro:content';
 const featured=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order).slice(0,3);
 ---
-<Base title="Royallio Partners | Digital growth agency in Kenya" description="Royallio Partners is a digital growth agency in Kenya. We get businesses found, then turn attention into enquiries and customers through search, social, email, conversion work and the website behind it.">
+<Base title="Royallio Partners | Digital marketing and web development in Kenya" description="Royallio Partners is a digital marketing and web development company in Kenya. Search, social media, email, conversion work and software. Request a free audit.">
 <section class="hero"><div class="w">
-<div><p class="eyebrow">Digital growth agency, based in Kenya</p><h1>Digital visibility that <span class="hl">turns into revenue.</span></h1><p class="lead">We get your business found by the people already looking, then turn that attention into enquiries and customers. Search, social, email and conversion work, with the website and software underneath to make it all pay off.</p><div class="cta"><a class="btn" href="/contact">Request a free audit</a><a class="alt" href="/work">See our work</a></div></div>
+<div><p class="eyebrow">Digital marketing and web development</p><h1>We help businesses <span class="hl">get found online and win customers.</span></h1><p class="lead">Royallio Partners is based in Kenya. We run search, social media, email, conversion work and software as one service.</p><div class="cta"><a class="btn" href="/contact">Request a free audit</a><a class="alt" href="/work">See our work</a></div></div>
 <div class="collage"><Image class="c1" src={heroA} alt="Royallio Properties luxury property site" widths={[480,720,1000]} sizes="(max-width: 900px) 90vw, 46vw" loading="eager"/><Image class="c2" src={heroB} alt="PromptPlaybook reading platform" widths={[480,720,1000]} sizes="(max-width: 900px) 70vw, 32vw" loading="eager"/><Image class="c3" src={heroC} alt="Marble AI agent dashboard" widths={[480,720,1000]} sizes="(max-width: 900px) 60vw, 28vw" loading="eager"/></div>
 </div></section>
-<section class="band"><div class="w"><p class="big">One outcome. Every channel we run is judged by whether more of the right people become your customers.</p></div></section>
-<section><div class="w"><h2>One system, four stages</h2><p class="sub">Each stage feeds the next, so we run them together and nothing is bought in isolation.</p>
+<section class="band stmt"><div class="w"><p class="big">We measure every channel by one thing: how many of the right people contact you.</p></div></section>
+<section><div class="w"><h2>Services</h2><p class="sub">Four areas of work that support one aim.</p>
 <div class="bento">
-<div class="tile dk t7"><div><h3>Get found</h3><p>Search engine optimisation, social media and content that put you in front of people at the moment they are looking.</p></div><ul><li>Search engine optimisation</li><li>Social media</li><li>Content</li></ul></div>
-<div class="tile gr t5"><div><h3>Convert</h3><p>Visitors who leave are wasted traffic. We find where they drop out, fix it, then follow up by email.</p></div><ul><li>Conversion optimisation</li><li>Email marketing</li><li>Sales support</li></ul></div>
-<div class="tile sf t5"><div><h3>Foundation</h3><p>The website and software people land on, built so search, email and conversion work can do their job.</p></div><ul><li>Website design</li><li>Software development</li></ul></div>
-<div class="tile sf t7"><div><h3>Keep growing</h3><p>Growth is not a launch. We maintain and improve what is live so results keep building.</p></div><ul><li>Maintenance</li><li>Ongoing improvements</li></ul></div>
-</div><p style="margin:48px 0 0"><a class="alt" href="/services">All services in detail</a></p></div></section>
-<section class="tone"><div class="w"><h2>Selected work</h2><p class="sub">Products we have designed and built. Each one shows how we think about being found and being chosen.</p>{featured.map((e,i)=><ProjectRow entry={e} reverse={i%2===1}/>)}<p style="margin:0"><a class="alt" href="/work">See all projects</a></p></div></section>
-<section><div class="w"><h2>How it starts</h2><p class="sub">No pitch deck and no long proposal first. We start with your site.</p>
-<div class="steps"><div><h3>You send your site</h3><p>Share the address and tell us what the site should be doing for the business.</p></div><div><h3>We audit it</h3><p>You receive a plain list of what is holding it back, in the order we would fix it.</p></div><div><h3>We agree the work</h3><p>If you want us to do it, you get a written scope and price before anything begins.</p></div></div></div></section>
-<section class="band"><div class="w"><div class="faq"><div><h2>Questions</h2><p class="sub">The ones people ask before they send us their site.</p></div><div class="faq-list"><details><summary>What does the audit cover?</summary><p>How the site is built, how it shows up in search, how it behaves on a phone and what stops a visitor from getting in touch. You get the findings in plain language.</p></details>
-<details><summary>Do I have to hire you afterwards?</summary><p>No. The findings are yours either way.</p></details>
-<details><summary>How is the work priced?</summary><p>Each project is scoped first. You see the scope and the price in writing before anything starts.</p></details>
-<details><summary>Can you work on a site someone else built?</summary><p>Yes. The audit starts from what exists, and we say plainly whether it should be improved or rebuilt.</p></details>
-<details><summary>Do you build software as well as websites?</summary><p>Yes. Dashboards, marketplaces and directories are part of our work, and the Work page shows examples.</p></details>
+<div class="tile dk t7"><div><h3>Visibility</h3><p>Make your business easy to find on Google and social media.</p></div><ul><li>Search engine optimisation</li><li>Content</li><li>Social media</li></ul></div>
+<div class="tile gr t5"><div><h3>Conversion</h3><p>Turn visits into enquiries, and enquiries into customers.</p></div><ul><li>Conversion optimisation</li><li>Email marketing</li><li>Sales support</li></ul></div>
+<div class="tile sf t5"><div><h3>Websites and software</h3><p>Build the sites and systems the rest depends on.</p></div><ul><li>Website design</li><li>Software development</li></ul></div>
+<div class="tile sf t7"><div><h3>Maintenance</h3><p>Keep what is live fast, secure and up to date.</p></div><ul><li>Maintenance</li><li>Ongoing improvement</li></ul></div>
+</div><p style="margin:48px 0 0"><a class="alt" href="/services">Services in detail</a></p></div></section>
+<section class="tone"><div class="w"><h2>Selected work</h2><p class="sub">Products we have designed and built.</p>{featured.map((e,i)=><ProjectRow entry={e} reverse={i%2===1}/>)}<p style="margin:0"><a class="alt" href="/work">See all projects</a></p></div></section>
+<section class="band"><div class="w"><h2>What the free audit checks</h2><p class="sub">Five areas, checked one by one.</p>
+<div class="checks"><div><h3>Crawling and indexing</h3><p>Whether search engines can reach, read and index your pages.</p></div><div><h3>Page speed</h3><p>Core Web Vitals against Google’s thresholds: loading within 2.5 seconds, response to input within 200 milliseconds, layout shift under 0.1.</p></div><div><h3>Mobile layout</h3><p>How each page looks and works on a phone.</p></div><div><h3>Titles and descriptions</h3><p>Whether each page states what it is about, in search results and on the page.</p></div><div><h3>Contact path</h3><p>How many steps a visitor takes to reach you.</p></div></div></div></section>
+<section><div class="w"><h2>How it works</h2><p class="sub">Three steps.</p>
+<div class="steps"><div><h3>Send your site</h3><p>Share the address and what the site should achieve.</p></div><div><h3>Receive the report</h3><p>We check the site against the list above and write up what we find. The report is yours either way.</p></div><div><h3>Decide</h3><p>If you want us to do the work, we send a written scope and price.</p></div></div></div></section>
+<section class="band"><div class="w"><div class="faq"><div><h2>Questions</h2><p class="sub">Answers before you send us your site.</p></div><div class="faq-list">
+<details><summary>What does the audit cover?</summary><p>Crawling and indexing, page speed, mobile layout, page titles and descriptions, and how easily a visitor can contact you. You receive a written report.</p></details>
+<details><summary>Do I have to hire you afterwards?</summary><p>No. The report is yours either way.</p></details>
+<details><summary>How is the work priced?</summary><p>We scope each project first and send the price in writing before work starts.</p></details>
+<details><summary>Can you work on a site someone else built?</summary><p>Yes. The audit starts from what exists and says whether to improve it or rebuild it.</p></details>
+<details><summary>How long do results take?</summary><p>Search results build over months, not days. The report gives an estimate for your site.</p></details>
 <details><summary>Where do you work?</summary><p>We are based in Kenya and work with clients anywhere.</p></details>
 </div></div></div></section>
 <Cta/>

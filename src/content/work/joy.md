@@ -1,8 +1,8 @@
 ---
 title: "Joy Leather"
 order: 3
-summary: "An online shoe store with browsing by category, opening hours and a direct contact route on WhatsApp."
-demonstrates: "A storefront built around how customers reach a local business, with a short path from browsing to a message."
+summary: "An online shoe store with category browsing and WhatsApp contact."
+demonstrates: "A short path from browsing to a message."
 cover: ../../assets/joy.jpg
 alt: "Joy Leather storefront with category browsing"
 ---

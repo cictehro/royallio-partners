@@ -1,8 +1,8 @@
 ---
 title: "abtv"
 order: 7
-summary: "A large directory of live TV channels, browsable by country and category, with search."
-demonstrates: "Structuring a very large set of pages so each can be found, a core search problem."
+summary: "A directory of live TV channels by country and category, with search."
+demonstrates: "A large set of pages organised so each can be found."
 cover: ../../assets/abtv.jpg
 alt: "abtv live TV directory"
 ---

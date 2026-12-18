@@ -1,8 +1,8 @@
 ---
 title: "Translate"
 order: 10
-summary: "A translation studio with side-by-side input and output panels, language switching and paste and detect tools."
-demonstrates: "A single-purpose tool made calm and fast through restrained, editorial design."
+summary: "A translation tool with side-by-side panels and language switching."
+demonstrates: "One task, done simply."
 cover: ../../assets/translate.jpg
 alt: "Translate language studio"
 ---

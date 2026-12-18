@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 const {title,description}=Astro.props;
 const url=new URL(Astro.url.pathname,Astro.site).href;
-const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Digital growth agency in Kenya: search, social, email, conversion work, websites and software that turn visibility into revenue.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
+const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Digital marketing and web development company in Kenya: search, social media, email, conversion work and software.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
 ---
 <!doctype html>
 <html lang="en"><head>
@@ -14,4 +14,13 @@ const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalServic
 <link rel="canonical" href={url}><link rel="sitemap" href="/sitemap-index.xml">
 <meta property="og:type" content="website"><meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={url}><meta property="og:site_name" content="Royallio Partners">
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
-</head><body><Header/><main><slot/></main><Footer/></body></html>
+<script is:inline>document.documentElement.classList.add('js')</script>
+</head><body><Header/><main><slot/></main><Footer/>
+<script>
+const els=document.querySelectorAll('section:not(.hero) h2,.tile,.svc,.proj,.steps,.faq-list,.big,.checks');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+els.forEach(e=>io.observe(e));
+}else{els.forEach(e=>e.classList.add('in'))}
+</script>
+</body></html>

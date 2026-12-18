@@ -1,8 +1,8 @@
 ---
 title: "Royallio Properties"
 order: 1
-summary: "A luxury property portfolio site presenting residences, heritage and enquiry, with currency and language selection."
-demonstrates: "Premium presentation: a dark, editorial layout where photography and restraint carry the brand."
+summary: "A property portfolio site with residences, heritage and enquiry pages, plus currency and language selection."
+demonstrates: "Photography-led layout for a premium brand."
 cover: ../../assets/properties.jpg
 alt: "Royallio Properties luxury property site"
 ---
