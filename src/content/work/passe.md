@@ -1,6 +1,7 @@
 ---
 title: "Passe"
 order: 9
+pillar: "Web Design & Development"
 summary: "A passport index with a world visa map, rankings and comparison."
 demonstrates: "Dense data turned into readable pages."
 cover: ../../assets/passe.jpg

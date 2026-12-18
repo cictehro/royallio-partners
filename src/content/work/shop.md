@@ -1,6 +1,7 @@
 ---
 title: "CMPS"
-order: 6
+order: 5
+pillar: "Web Design & Development"
 summary: "An electronics store with search, twelve categories and promotions."
 demonstrates: "Store structure at scale."
 cover: ../../assets/shop.jpg

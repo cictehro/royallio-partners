@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import {contact} from '../config';
+import Faq from '../components/Faq.astro';
 ---
 <Base title="Contact | Royallio Partners" description="Request a free audit of your website from Royallio Partners. Tell us the address and what you want the site to do.">
 <section class="page"><div class="w contact">
@@ -9,6 +10,7 @@ import {contact} from '../config';
 {(contact.whatsapp||contact.email)&&<div class="direct">{contact.whatsapp&&<a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp us directly</a>}{contact.email&&<a href={`mailto:${contact.email}`}>{contact.email}</a>}</div>}</div>
 <div class="formcard"><h2>Your details</h2><form id="audit-form" data-wa={contact.whatsapp} data-em={contact.email}><div><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div><div><label for="site">Your website address</label><input id="site" name="site" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.co.ke" required></div><div><label for="goal">What do you want it to do?</label><textarea id="goal" name="goal" required></textarea></div><div><button class="btn" type="submit">Send request</button></div><p id="status" role="status"></p></form></div>
 </div></section>
+<Faq/>
 <script>
 const f=document.getElementById('audit-form');
 const s=document.getElementById('status');

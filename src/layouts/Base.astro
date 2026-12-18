@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 const {title,description}=Astro.props;
 const url=new URL(Astro.url.pathname,Astro.site).href;
-const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Digital marketing and web development company in Kenya: search, social media, email, conversion work and software.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
+const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalService','@id':`${Astro.site}#org`,name:'Royallio Partners',url:Astro.site,description:'Digital growth agency serving clients worldwide: digital marketing, web design and development, digital solutions and automation.',areaServed:'Kenya',knowsAbout:['Search engine optimisation','Website design','Software development','Email marketing','Conversion optimisation']},{'@type':'WebPage',url,name:title,description}]};
 ---
 <!doctype html>
 <html lang="en"><head>
@@ -17,7 +17,7 @@ const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalServic
 <script is:inline>document.documentElement.classList.add('js')</script>
 </head><body><Header/><main><slot/></main><Footer/>
 <script>
-const els=document.querySelectorAll('section:not(.hero) h2,.tile,.svc,.proj,.steps,.faq-list,.big,.checks');
+const els=document.querySelectorAll('section:not(.hero) h2,.tile,.svc,.proj,.wcard,.why,.steps,.faq-list,.big,.checks');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
 els.forEach(e=>io.observe(e));

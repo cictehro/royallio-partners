@@ -1,6 +1,7 @@
 ---
 title: "Joy Leather"
-order: 3
+order: 2
+pillar: "Web Design & Development"
 summary: "An online shoe store with category browsing and WhatsApp contact."
 demonstrates: "A short path from browsing to a message."
 cover: ../../assets/joy.jpg

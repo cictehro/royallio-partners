@@ -1,6 +1,7 @@
 ---
 title: "Royallio Properties"
 order: 1
+pillar: "Web Design & Development"
 summary: "A property portfolio site with residences, heritage and enquiry pages, plus currency and language selection."
 demonstrates: "Photography-led layout for a premium brand."
 cover: ../../assets/properties.jpg

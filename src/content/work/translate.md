@@ -1,6 +1,7 @@
 ---
 title: "Translate"
 order: 10
+pillar: "Web Design & Development"
 summary: "A translation tool with side-by-side panels and language switching."
 demonstrates: "One task, done simply."
 cover: ../../assets/translate.jpg

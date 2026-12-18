@@ -183,6 +183,26 @@ h2{margin:0 0 24px}
 .stmt .w,.gband .w{position:relative}
 .gband{position:relative;z-index:1;overflow:hidden;background:radial-gradient(circle at 0 100%,#0E6842 0 24%,transparent 24.1%),radial-gradient(circle at 0 100%,#0D6240 0 42%,transparent 42.1%),#0B5D3B;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),0 100%);padding:var(--sp) 0 calc(var(--sp) + var(--cut))}
 main:has(>.gband)+footer{margin-top:calc(var(--cut) * -1);padding-top:calc(104px + var(--cut))}
-.js :where(section:not(.hero) h2,.tile,.svc,.proj,.steps,.faq-list,.big,.checks){opacity:0;transform:translateY(20px);transition:opacity .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1)}
+.js :where(section:not(.hero) h2,.tile,.svc,.proj,.wcard,.why,.steps,.faq-list,.big,.checks){opacity:0;transform:translateY(20px);transition:opacity .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1)}
 .js .in{opacity:1;transform:none}
 @media (max-width:900px){:root{--cut:40px}}
+.t4{grid-column:span 4}
+.tile .n{font-weight:700;color:var(--a);margin:0 0 20px}
+.bento .tile{min-height:clamp(300px,30vw,420px)}
+.pl{font-weight:600;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin:0}
+.workgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,64px) clamp(24px,3vw,40px)}
+.wcard{display:flex;flex-direction:column;gap:24px;color:inherit;text-decoration:none}
+.wcard.lead{grid-column:1/-1}
+.wcard figure{margin:0}
+.wcard img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 0 0 1px rgb(20 18 15/.14),0 30px 60px -28px rgb(20 18 15/.45);transition:transform .3s}
+.wcard:hover img{transform:translateY(-4px)}
+.wcard>div{display:grid;gap:10px}
+.wcard h3{font-size:clamp(1.6rem,2.6vw,2.4rem);margin:0;letter-spacing:-.025em;color:inherit}
+.wcard.lead h3{font-size:clamp(2rem,4vw,3.4rem)}
+.wcard p{margin:0;max-width:56ch}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:48px 40px;margin-top:clamp(56px,6vw,96px)}
+.why h3{color:var(--a);font-size:1.25rem}
+.why p{margin:0}
+.tone .faq-list details{background:rgb(20 18 15/.06)}
+.tone .faq-list details:hover,.tone .faq-list details[open]{background:rgb(20 18 15/.1)}
+@media (max-width:900px){.t4{grid-column:span 12}.workgrid{grid-template-columns:1fr}}

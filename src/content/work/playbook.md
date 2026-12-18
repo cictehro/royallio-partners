@@ -1,6 +1,7 @@
 ---
 title: "PromptPlaybook"
-order: 4
+order: 6
+pillar: "Web Design & Development"
 summary: "A reading platform with a library, genres and four languages."
 demonstrates: "Editorial type with a light and dark theme."
 cover: ../../assets/playbook.jpg

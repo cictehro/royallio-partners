@@ -1,6 +1,7 @@
 ---
 title: "Royallio Financial Intelligence"
-order: 2
+order: 4
+pillar: "Digital Solutions & Automation"
 summary: "A markets platform with a live ticker, a stock screener and AI market signals."
 demonstrates: "Dense data, made quick to scan."
 cover: ../../assets/financial.jpg

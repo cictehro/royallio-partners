@@ -5,60 +5,25 @@ import {Image} from 'astro:assets';
 import heroA from '../assets/properties.jpg';
 import heroB from '../assets/playbook.jpg';
 import heroC from '../assets/marble.jpg';
-import ProjectRow from '../components/ProjectRow.astro';
+import WorkCard from '../components/WorkCard.astro';
 import {getCollection} from 'astro:content';
 const featured=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order).slice(0,3);
 ---
-<Base title="Royallio Partners | Digital marketing and web development in Kenya" description="Royallio Partners is a digital marketing and web development company in Kenya. Search, social media, email, conversion work and software. Request a free audit.">
+<Base title="Royallio Partners | Digital growth agency" description="Royallio Partners is a digital growth agency serving clients worldwide: digital marketing, web design and development, and digital solutions and automation. Request a free audit.">
 <section class="hero"><div class="w">
-<div><p class="eyebrow">Digital marketing and web development</p><h1>We help businesses <span class="hl">get found online and win customers.</span></h1><p class="lead">Royallio Partners is based in Kenya. We run search, social media, email, conversion work and software as one service.</p><div class="cta"><a class="btn" href="/contact">Request a free audit</a><a class="alt" href="/work">See our work</a></div></div>
+<div><p class="eyebrow">Digital growth agency</p><h1>Turn your digital presence into a <span class="hl">growth engine.</span></h1><p class="lead">We help ambitious businesses attract customers, build better digital experiences and grow through strategic marketing, web development and intelligent digital solutions.</p><div class="cta"><a class="btn" href="/contact">Request a free audit</a><a class="alt" href="/work">See our work</a></div></div>
 <div class="collage"><Image class="c1" src={heroA} alt="Royallio Properties luxury property site" widths={[480,720,1000]} sizes="(max-width: 900px) 90vw, 46vw" loading="eager"/><Image class="c2" src={heroB} alt="PromptPlaybook reading platform" widths={[480,720,1000]} sizes="(max-width: 900px) 70vw, 32vw" loading="eager"/><Image class="c3" src={heroC} alt="Marble AI agent dashboard" widths={[480,720,1000]} sizes="(max-width: 900px) 60vw, 28vw" loading="eager"/></div>
 </div></section>
-<section class="band stmt"><div class="w"><p class="big">We measure every channel by one thing: how many of the right people contact you.</p></div></section>
-<section><div class="w"><h2>Services</h2><p class="sub">Four areas of work that support one aim.</p>
+<section><div class="w"><h2>Capabilities</h2><p class="sub">Three service pillars.</p>
 <div class="bento">
-<div class="tile dk t7"><div><h3>Visibility</h3><p>Make your business easy to find on Google and social media.</p></div><ul><li>Search engine optimisation</li><li>Content</li><li>Social media</li></ul></div>
-<div class="tile gr t5"><div><h3>Conversion</h3><p>Turn visits into enquiries, and enquiries into customers.</p></div><ul><li>Conversion optimisation</li><li>Email marketing</li><li>Sales support</li></ul></div>
-<div class="tile sf t5"><div><h3>Websites and software</h3><p>Build the sites and systems the rest depends on.</p></div><ul><li>Website design</li><li>Software development</li></ul></div>
-<div class="tile sf t7"><div><h3>Maintenance</h3><p>Keep what is live fast, secure and up to date.</p></div><ul><li>Maintenance</li><li>Ongoing improvement</li></ul></div>
+<div class="tile dk t4"><div><p class="n">01</p><h3>Digital Marketing &amp; Growth</h3><p>SEO, content, paid advertising, social media, email marketing and digital strategy.</p></div></div>
+<div class="tile gr t4"><div><p class="n">02</p><h3>Web Design &amp; Development</h3><p>Business websites, e-commerce, landing pages and conversion optimisation.</p></div></div>
+<div class="tile sf t4"><div><p class="n">03</p><h3>Digital Solutions &amp; Automation</h3><p>CRM integrations, business automation, analytics systems and practical AI implementations.</p></div></div>
 </div><p style="margin:48px 0 0"><a class="alt" href="/services">Services in detail</a></p></div></section>
-<section class="tone"><div class="w"><h2>Selected work</h2><p class="sub">Products we have designed and built.</p>{featured.map((e,i)=><ProjectRow entry={e} reverse={i%2===1}/>)}<p style="margin:0"><a class="alt" href="/work">See all projects</a></p></div></section>
-<section class="band"><div class="w"><h2>What the free audit checks</h2><p class="sub">Five areas, checked one by one.</p>
-<div class="checks"><div><h3>Crawling and indexing</h3><p>Whether search engines can reach, read and index your pages.</p></div><div><h3>Page speed</h3><p>Core Web Vitals against Google’s thresholds: loading within 2.5 seconds, response to input within 200 milliseconds, layout shift under 0.1.</p></div><div><h3>Mobile layout</h3><p>How each page looks and works on a phone.</p></div><div><h3>Titles and descriptions</h3><p>Whether each page states what it is about, in search results and on the page.</p></div><div><h3>Contact path</h3><p>How many steps a visitor takes to reach you.</p></div></div></div></section>
-<section><div class="w"><h2>How it works</h2><p class="sub">Three steps.</p>
-<div class="steps"><div><h3>Send your site</h3><p>Share the address and what the site should achieve.</p></div><div><h3>Receive the report</h3><p>We check the site against the list above and write up what we find. The report is yours either way.</p></div><div><h3>Decide</h3><p>If you want us to do the work, we send a written scope and price.</p></div></div></div></section>
-<section class="band"><div class="w"><div class="faq"><div><h2>Questions</h2><p class="sub">Answers before you send us your site.</p></div><div class="faq-list">
-<details><summary>What does the audit cover?</summary><p>Crawling and indexing, page speed, mobile layout, page titles and descriptions, and how easily a visitor can contact you. You receive a written report.</p></details>
-<details><summary>Do I have to hire you afterwards?</summary><p>No. The report is yours either way.</p></details>
-<details><summary>How is the work priced?</summary><p>We scope each project first and send the price in writing before work starts.</p></details>
-<details><summary>Can you work on a site someone else built?</summary><p>Yes. The audit starts from what exists and says whether to improve it or rebuild it.</p></details>
-<details><summary>How long do results take?</summary><p>Search results build over months, not days. The report gives an estimate for your site.</p></details>
-<details><summary>Where do you work?</summary><p>We are based in Kenya and work with clients anywhere.</p></details>
-</div></div></div></section>
+<section class="tone"><div class="w"><h2>Selected work</h2><p class="sub">Websites, stores and applications we have designed and built.</p><div class="workgrid">{featured.map((e,i)=><WorkCard entry={e} lead={i===0}/>)}</div><p style="margin:56px 0 0"><a class="alt" href="/work">See all projects</a></p></div></section>
+<section class="band stmt"><div class="w"><p class="big">Technology supports the business. Growth is the product.</p>
+<div class="why"><div><h3>One team</h3><p>Marketing, websites and automation are planned together, so each supports the others.</p></div><div><h3>Audit first</h3><p>We review your digital presence before we recommend anything.</p></div><div><h3>Written scope and price</h3><p>You see what we will do and what it costs before work starts.</p></div><div><h3>We build as well as advise</h3><p>The sites, stores and applications in our portfolio were designed and built by us.</p></div></div></div></section>
+<section><div class="w"><h2>Our process</h2><p class="sub">Four steps.</p>
+<div class="steps"><div><h3>Audit</h3><p>We review your site, search presence and contact path. The report is yours either way.</p></div><div><h3>Plan</h3><p>We agree goals and send a written scope and price.</p></div><div><h3>Deliver</h3><p>We build, publish and launch the agreed work.</p></div><div><h3>Improve</h3><p>We measure results and keep improving what is live.</p></div></div></div></section>
 <Cta/>
-<script>
-const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.querySelectorAll<HTMLDetailsElement>('.faq-list details').forEach(el=>{
-const body=el.querySelector('p') as HTMLElement;
-const sum=el.querySelector('summary') as HTMLElement;
-let anim:Animation|null=null;
-sum.addEventListener('click',e=>{
-e.preventDefault();
-if(reduce){el.open=!el.open;return}
-anim?.cancel();
-body.style.overflow='hidden';
-const pb=getComputedStyle(body).paddingBottom;
-if(!el.open){
-el.open=true;
-const h=body.offsetHeight;
-anim=body.animate([{height:'0px',paddingBottom:'0px',opacity:0},{height:`${h}px`,paddingBottom:pb,opacity:1}],{duration:320,easing:'ease-out'});
-anim.onfinish=()=>{anim=null;body.style.overflow=''};
-}else{
-const h=body.offsetHeight;
-anim=body.animate([{height:`${h}px`,paddingBottom:pb,opacity:1},{height:'0px',paddingBottom:'0px',opacity:0}],{duration:260,easing:'ease-in'});
-anim.onfinish=()=>{anim=null;el.open=false;body.style.overflow=''};
-}
-});
-});
-</script>
 </Base>

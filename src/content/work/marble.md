@@ -1,6 +1,7 @@
 ---
 title: "Marble"
-order: 5
+order: 3
+pillar: "Digital Solutions & Automation"
 summary: "A dashboard for deploying AI agents, with a marketplace and team roles."
 demonstrates: "Accounts, permissions and dense screens kept readable."
 cover: ../../assets/marble.jpg

@@ -1,6 +1,7 @@
 ---
 title: "MSU Joint"
-order: 8
+order: 7
+pillar: "Web Design & Development"
 summary: "A student marketplace for Maseno University. Buyers contact sellers by WhatsApp or phone."
 demonstrates: "A marketplace built around the channels its users already use."
 cover: ../../assets/msu.jpg
