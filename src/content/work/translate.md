@@ -1,9 +1,13 @@
 ---
 title: "Translate"
 order: 10
-pillar: "Web Design & Development"
+category: "Software and applications"
+scope: "Design and development"
+features:
+  - "Side-by-side input and output panels"
+  - "Language swap control"
+  - "Paste and detect shortcuts"
 summary: "A translation tool with side-by-side panels and language switching."
-demonstrates: "One task, done simply."
 cover: ../../assets/translate.jpg
 alt: "Translate language studio"
 ---

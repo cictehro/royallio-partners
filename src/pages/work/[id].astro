@@ -3,26 +3,33 @@ import {Image,getImage} from 'astro:assets';
 import {getCollection,render} from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
+import Card from '../../components/Card.astro';
 import Pager from '../../components/Pager.astro';
 import Lightbox from '../../components/Lightbox.astro';
 export async function getStaticPaths(){
 const all=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order);
 const n=all.length;
-return all.map((entry,i)=>({params:{id:entry.id},props:{entry,prev:all[(i+n-1)%n],next:all[(i+1)%n],index:i,total:n}}));
+return all.map((entry,i)=>{
+const same=all.filter(e=>e.id!==entry.id&&e.data.category===entry.data.category);
+const rest=all.filter(e=>e.id!==entry.id&&e.data.category!==entry.data.category);
+return {params:{id:entry.id},props:{entry,prev:all[(i+n-1)%n],next:all[(i+1)%n],index:i,total:n,related:[...same,...rest].slice(0,2)}};
+});
 }
-const {entry,prev,next,index,total}=Astro.props;
+const {entry,prev,next,index,total,related}=Astro.props;
 const {Content}=await render(entry);
 const d=entry.data;
 const shots=[{src:d.cover,alt:d.alt},...d.gallery];
 const fulls=await Promise.all(shots.map(s=>getImage({src:s.src,width:1920,format:'webp'})));
 ---
 <Base title={`${d.title} | Royallio Partners`} description={d.summary}>
-<section class="page"><div class="w"><div class="top-pager"><Pager prev={prev} next={next} index={index} total={total}/></div><p class="pl" style="margin:0 0 16px">{d.pillar}</p><h1>{d.title}</h1><p class="lead" style="margin:28px 0 0">{d.summary}</p></div></section>
-<section style="padding-top:24px"><div class="w">
-<button class="zoom" type="button" data-full={fulls[0].src} data-alt={shots[0].alt} aria-label={`Enlarge image: ${shots[0].alt}`}><Image class="cover" src={shots[0].src} alt={shots[0].alt} widths={[640,960,1400,1920]} sizes="(max-width: 1320px) 100vw, 1240px" loading="eager"/></button>
-<div class="two" style="margin:80px 0"><div><h2>What it shows</h2><p class="lead" style="margin:0">{d.demonstrates}</p></div><div class="prose"><Content/></div></div>
-{shots.length>1&&<div class="gallery">{shots.slice(1).map((s,i)=><button class="zoom" type="button" data-full={fulls[i+1].src} data-alt={s.alt} aria-label={`Enlarge image: ${s.alt}`}><Image src={s.src} alt={s.alt} widths={[640,960,1400]} sizes="(max-width: 900px) 100vw, 1240px" loading="lazy"/></button>)}</div>}
-<Pager prev={prev} next={next} index={index} total={total}/></div></section>
+<section class="page" style="padding-bottom:48px"><div class="w"><p class="label">{d.category}</p><h1>{d.title}</h1><p class="lede">{d.summary}</p>
+<dl class="meta"><div><dt>Category</dt><dd>{d.category}</dd></div><div><dt>Scope</dt><dd>{d.scope}</dd></div></dl></div></section>
+<section style="padding-top:0"><div class="w">
+<button class="zoom" type="button" data-full={fulls[0].src} data-alt={shots[0].alt} aria-label={`Enlarge image: ${shots[0].alt}`}><Image class="cover" src={shots[0].src} alt={shots[0].alt} widths={[640,960,1400,1920]} sizes="(max-width: 1280px) 100vw, 1184px" loading="eager"/></button>
+<div class="two" style="margin-top:clamp(64px,8vw,120px)"><div><p class="label">What we delivered</p><h2>{d.title}</h2></div><div><div class="prose"><Content/></div>{d.features.length>0&&<ul class="feat" style="margin-top:40px">{d.features.map(f=><li>{f}</li>)}</ul>}</div></div>
+{shots.length>1&&<div class="gallery">{shots.slice(1).map((s,i)=><button class="zoom" type="button" data-full={fulls[i+1].src} data-alt={s.alt} aria-label={`Enlarge image: ${s.alt}`}><Image src={s.src} alt={s.alt} widths={[640,960,1400]} sizes="(max-width: 900px) 100vw, 580px" loading="lazy"/></button>)}</div>}
+</div></section>
+<section class="pale"><div class="w"><p class="label">Related projects</p><h2 style="margin-bottom:clamp(40px,5vw,72px)">More <em>work.</em></h2><div class="grid2">{related.map(e=><Card entry={e}/>)}</div><div style="margin-top:clamp(56px,7vw,96px)"><Pager prev={prev} next={next} index={index} total={total}/></div></div></section>
 <Cta/>
 <Lightbox/>
 </Base>

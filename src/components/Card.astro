@@ -1,0 +1,6 @@
+---
+import {Image} from 'astro:assets';
+const {entry,sizes='(max-width: 900px) 100vw, 640px',cls=''}=Astro.props;
+const d=entry.data;
+---
+<a class={`card ${cls}`} href={`/work/${entry.id}`} data-cat={d.category}><figure><Image src={d.cover} alt={d.alt} widths={[640,960,1400,1920]} sizes={sizes} loading="lazy"/></figure><div class="tx"><p class="cat">{d.category}</p><h3>{d.title}</h3><p>{d.summary}</p></div></a>

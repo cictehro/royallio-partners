@@ -1,9 +1,15 @@
 ---
 title: "Passe"
 order: 9
-pillar: "Web Design & Development"
+category: "Digital platforms"
+scope: "Design and development"
+features:
+  - "Passport search with rank and mobility score"
+  - "World map coloured by visa requirement"
+  - "Destinations list with the requirement for each country"
+  - "Side-by-side comparison"
+  - "Citizenship and residency by investment programmes"
 summary: "A passport index with a world visa map, rankings and comparison."
-demonstrates: "Dense data turned into readable pages."
 cover: ../../assets/passe.jpg
 alt: "Passe passport and mobility index"
 ---

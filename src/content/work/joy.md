@@ -1,9 +1,14 @@
 ---
 title: "Joy Leather"
-order: 2
-pillar: "Web Design & Development"
+order: 3
+category: "E-commerce"
+scope: "Design and development"
+features:
+  - "Browsing by category: business, school, casual, boots, sandals, women and kids"
+  - "Contact form that opens WhatsApp with the message prepared"
+  - "Opening hours with an open-now indicator"
+  - "Product enquiries sent straight to WhatsApp"
 summary: "An online shoe store with category browsing and WhatsApp contact."
-demonstrates: "A short path from browsing to a message."
 cover: ../../assets/joy.jpg
 alt: "Joy Leather storefront with category browsing"
 ---

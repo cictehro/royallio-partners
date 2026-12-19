@@ -1,9 +1,15 @@
 ---
 title: "CMPS"
-order: 5
-pillar: "Web Design & Development"
+order: 6
+category: "E-commerce"
+scope: "Design and development"
+features:
+  - "Search across all products or within a category"
+  - "Twelve product categories"
+  - "Promotional carousel and flash deals"
+  - "Wishlist, cart, order tracking and sell-with-us links"
+  - "Shipping coverage and free shipping threshold in the top bar"
 summary: "An electronics store with search, twelve categories and promotions."
-demonstrates: "Store structure at scale."
 cover: ../../assets/shop.jpg
 alt: "CMPS electronics storefront"
 ---

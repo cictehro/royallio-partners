@@ -1,9 +1,14 @@
 ---
 title: "Royallio Properties"
 order: 1
-pillar: "Web Design & Development"
+category: "Websites"
+scope: "Design and development"
+features:
+  - "Statement-led landing page with large photography"
+  - "Navigation to residences, heritage and enquiry"
+  - "Currency and language selection"
+  - "A portfolio figures strip"
 summary: "A property portfolio site with residences, heritage and enquiry pages, plus currency and language selection."
-demonstrates: "Photography-led layout for a premium brand."
 cover: ../../assets/properties.jpg
 alt: "Royallio Properties luxury property site"
 ---

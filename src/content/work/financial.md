@@ -1,9 +1,15 @@
 ---
 title: "Royallio Financial Intelligence"
-order: 4
-pillar: "Digital Solutions & Automation"
+order: 5
+category: "Digital platforms"
+scope: "Design and development"
+features:
+  - "Live ticker across African and global markets"
+  - "Stock screener filtered by exchange, sector, market capitalisation, P/E and dividend"
+  - "Results table with price, change, sector, signal and trend"
+  - "AI signal line in the markets panel"
+  - "Six interface languages"
 summary: "A markets platform with a live ticker, a stock screener and AI market signals."
-demonstrates: "Dense data, made quick to scan."
 cover: ../../assets/financial.jpg
 alt: "Royallio Financial Intelligence landing page with live markets panel"
 gallery:

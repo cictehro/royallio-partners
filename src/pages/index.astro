@@ -1,29 +1,35 @@
 ---
-import Base from '../layouts/Base.astro';
-import Cta from '../components/Cta.astro';
 import {Image} from 'astro:assets';
-import heroA from '../assets/properties.jpg';
-import heroB from '../assets/playbook.jpg';
-import heroC from '../assets/marble.jpg';
-import WorkCard from '../components/WorkCard.astro';
 import {getCollection} from 'astro:content';
-const featured=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order).slice(0,3);
+import Base from '../layouts/Base.astro';
+import Landscape from '../components/Landscape.astro';
+import Card from '../components/Card.astro';
+import Cta from '../components/Cta.astro';
+import properties from '../assets/properties.jpg';
+import marble from '../assets/marble.jpg';
+const hero=Object.values(import.meta.glob('../assets/hero.{jpg,jpeg,png,webp}',{eager:true,import:'default'}))[0] as any;
+const all=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order).slice(0,4);
 ---
-<Base title="Royallio Partners | Digital growth agency" description="Royallio Partners is a digital growth agency serving clients worldwide: digital marketing, web design and development, and digital solutions and automation. Request a free audit.">
-<section class="hero"><div class="w">
-<div><p class="eyebrow">Digital growth agency</p><h1>Turn your digital presence into a <span class="hl">growth engine.</span></h1><p class="lead">We help ambitious businesses attract customers, build better digital experiences and grow through strategic marketing, web development and intelligent digital solutions.</p><div class="cta"><a class="btn" href="/contact">Request a free audit</a><a class="alt" href="/work">See our work</a></div></div>
-<div class="collage"><Image class="c1" src={heroA} alt="Royallio Properties luxury property site" widths={[480,720,1000]} sizes="(max-width: 900px) 90vw, 46vw" loading="eager"/><Image class="c2" src={heroB} alt="PromptPlaybook reading platform" widths={[480,720,1000]} sizes="(max-width: 900px) 70vw, 32vw" loading="eager"/><Image class="c3" src={heroC} alt="Marble AI agent dashboard" widths={[480,720,1000]} sizes="(max-width: 900px) 60vw, 28vw" loading="eager"/></div>
+<Base overlay={true} title="Royallio Partners | Digital growth agency" description="Royallio Partners is a digital growth agency. We bring strategy, marketing, digital experiences and technology together to help businesses attract customers, work smarter and grow.">
+<section class="hero">{hero?<Image class="herobg" src={hero} alt="" widths={[960,1440,1920,2560]} sizes="100vw" loading="eager"/>:<Landscape/>}<div class="w"><h1>We help ambitious businesses turn digital ambition into <em>meaningful growth.</em></h1><p class="lede">Strategy, marketing, digital experiences and technology, brought together to help businesses attract customers, work smarter and grow.</p><div class="cta"><a class="btn" href="/contact">Start a conversation</a><a class="btn ghost" href="/work">Explore our work</a></div></div></section>
+<section><div class="w stmt"><div><p class="label">Our view</p><h2>Growth takes more than a campaign or a <em>good-looking website.</em></h2></div><div><p>Marketing, design and technology often work in separate places, and the business is left to join them up. We bring strategy, creative work and technology into one plan, so each part supports the others.</p><a class="under" href="/about">How we work</a></div></div></section>
+<section class="pale"><div class="w"><div class="head2"><div><p class="label">Capabilities</p><h2>Three divisions, <em>one plan.</em></h2></div><a class="under" href="/services">All services</a></div>
+<div class="cap"><div><p class="num">01</p><h3>Growth &amp; Marketing</h3></div><div><p>We help businesses reach the right audiences, strengthen their market presence and create sustainable customer acquisition opportunities.</p><a class="under" href="/services#growth">Explore Growth &amp; Marketing</a></div><div class="cimg c-a cpanel">01</div></div>
+<div class="cap"><div><p class="num">02</p><h3>Digital Experiences</h3></div><div><p>We create purposeful digital experiences that communicate value, engage audiences and support business growth.</p><a class="under" href="/services#experiences">Explore Digital Experiences</a></div><Image class="cimg c-b" src={properties} alt="Royallio Properties website" widths={[400,640]} sizes="(max-width: 900px) 100vw, 320px" loading="lazy"/></div>
+<div class="cap"><div><p class="num">03</p><h3>Technology &amp; Automation</h3></div><div><p>We use practical technology to simplify operations, improve efficiency and unlock new opportunities.</p><a class="under" href="/services#technology">Explore Technology &amp; Automation</a></div><Image class="cimg c-c" src={marble} alt="Marble dashboard" widths={[400,640]} sizes="(max-width: 900px) 100vw, 320px" loading="lazy"/></div>
 </div></section>
-<section><div class="w"><h2>Capabilities</h2><p class="sub">Three service pillars.</p>
-<div class="bento">
-<div class="tile dk t4"><div><p class="n">01</p><h3>Digital Marketing &amp; Growth</h3><p>SEO, content, paid advertising, social media, email marketing and digital strategy.</p></div></div>
-<div class="tile gr t4"><div><p class="n">02</p><h3>Web Design &amp; Development</h3><p>Business websites, e-commerce, landing pages and conversion optimisation.</p></div></div>
-<div class="tile sf t4"><div><p class="n">03</p><h3>Digital Solutions &amp; Automation</h3><p>CRM integrations, business automation, analytics systems and practical AI implementations.</p></div></div>
-</div><p style="margin:48px 0 0"><a class="alt" href="/services">Services in detail</a></p></div></section>
-<section class="tone"><div class="w"><h2>Selected work</h2><p class="sub">Websites, stores and applications we have designed and built.</p><div class="workgrid">{featured.map((e,i)=><WorkCard entry={e} lead={i===0}/>)}</div><p style="margin:56px 0 0"><a class="alt" href="/work">See all projects</a></p></div></section>
-<section class="band stmt"><div class="w"><p class="big">Technology supports the business. Growth is the product.</p>
-<div class="why"><div><h3>One team</h3><p>Marketing, websites and automation are planned together, so each supports the others.</p></div><div><h3>Audit first</h3><p>We review your digital presence before we recommend anything.</p></div><div><h3>Written scope and price</h3><p>You see what we will do and what it costs before work starts.</p></div><div><h3>We build as well as advise</h3><p>The sites, stores and applications in our portfolio were designed and built by us.</p></div></div></div></section>
-<section><div class="w"><h2>Our process</h2><p class="sub">Four steps.</p>
-<div class="steps"><div><h3>Audit</h3><p>We review your site, search presence and contact path. The report is yours either way.</p></div><div><h3>Plan</h3><p>We agree goals and send a written scope and price.</p></div><div><h3>Deliver</h3><p>We build, publish and launch the agreed work.</p></div><div><h3>Improve</h3><p>We measure results and keep improving what is live.</p></div></div></div></section>
+<section><div class="w"><div class="head2"><div><p class="label">Selected work</p><h2>Websites, platforms and <em>applications.</em></h2></div><a class="under" href="/work">All projects</a></div>
+<div class="wk"><Card cls="c1" entry={all[0]} sizes="(max-width: 1280px) 100vw, 1184px"/><Card cls="c2" entry={all[1]} sizes="(max-width: 900px) 100vw, 700px"/><Card cls="c3" entry={all[2]} sizes="(max-width: 900px) 100vw, 400px"/><Card cls="c4" entry={all[3]} sizes="(max-width: 900px) 100vw, 800px"/></div></div></section>
+<section class="pale"><div class="w two"><div><p class="label">Why work with us</p><h2>Strategy first. <em>Then everything else.</em></h2></div><div class="rows">
+<div><h3>Strategy before execution</h3><p>We agree what the business needs before we choose channels, designs or tools.</p></div>
+<div><h3>Creative and technical thinking together</h3><p>Design, marketing and engineering are planned in the same conversation.</p></div>
+<div><h3>Meaningful business outcomes</h3><p>We focus on enquiries, customers and efficiency, not on activity for its own sake.</p></div>
+<div><h3>Long-term improvement</h3><p>Launch is a starting point. We keep measuring and improving what is live.</p></div>
+<div><h3>Collaborative delivery</h3><p>You see the scope and the price in writing, and you are involved at each stage.</p></div>
+</div></div></section>
+<section class="dark"><div class="w"><p class="label">Our approach</p><h2>A simple process, <em>followed properly.</em></h2>
+<div class="steps4"><div><p class="n">01</p><h3>Understand</h3><p>The business, its objectives, its audience and its challenges.</p></div><div><p class="n">02</p><h3>Strategise</h3><p>A practical direction and the right solution for the problem.</p></div><div><p class="n">03</p><h3>Create</h3><p>Execution across marketing, design and technology.</p></div><div><p class="n">04</p><h3>Grow</h3><p>Measure progress, optimise and keep improving.</p></div></div></div></section>
+<section><div class="w"><p class="label">What to expect</p><h2 class="trust">We would rather show our work than <em>claim results.</em></h2>
+<div class="commit"><p>A written scope and price before work starts.</p><p>An audit report that is yours whether or not we work together.</p><p>One team across marketing, design and technology.</p></div></div></section>
 <Cta/>
 </Base>

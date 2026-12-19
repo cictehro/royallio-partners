@@ -1,9 +1,15 @@
 ---
 title: "Marble"
-order: 3
-pillar: "Digital Solutions & Automation"
+order: 4
+category: "Automation and technology"
+scope: "Design and development"
+features:
+  - "Workspace dashboard with agent activity and usage"
+  - "Agent marketplace for sales, support, HR, legal and finance"
+  - "Team page with invitations and roles"
+  - "Help centre with frequently asked questions"
+  - "Sign-in and account creation"
 summary: "A dashboard for deploying AI agents, with a marketplace and team roles."
-demonstrates: "Accounts, permissions and dense screens kept readable."
 cover: ../../assets/marble.jpg
 alt: "Marble AI agent dashboard"
 ---

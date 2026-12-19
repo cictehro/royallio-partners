@@ -1,9 +1,14 @@
 ---
 title: "PromptPlaybook"
-order: 6
-pillar: "Web Design & Development"
+order: 2
+category: "Digital platforms"
+scope: "Design and development"
+features:
+  - "Editorial landing page with a library entry point"
+  - "An explanation of how the platform works"
+  - "Catalogue summarised by titles, genres and languages"
+  - "Light and dark theme toggle"
 summary: "A reading platform with a library, genres and four languages."
-demonstrates: "Editorial type with a light and dark theme."
 cover: ../../assets/playbook.jpg
 alt: "PromptPlaybook reading platform"
 ---

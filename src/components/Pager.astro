@@ -1,4 +1,4 @@
 ---
 const {prev,next,index,total}=Astro.props;
 ---
-<nav class="pager" aria-label="Projects"><a class="pbtn" href={`/work/${prev.id}`}>Previous<span>{prev.data.title}</span></a><p>{index+1} of {total}</p><a class="pbtn r" href={`/work/${next.id}`}>Next<span>{next.data.title}</span></a></nav>
+<nav class="pager" aria-label="Projects"><a href={`/work/${prev.id}`}><span>Previous</span>{prev.data.title}</a><p>{index+1} of {total}</p><a class="r" href={`/work/${next.id}`}><span>Next</span>{next.data.title}</a></nav>

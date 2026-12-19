@@ -1,9 +1,14 @@
 ---
 title: "abtv"
 order: 8
-pillar: "Web Design & Development"
+category: "Digital platforms"
+scope: "Design and development"
+features:
+  - "For you, Countries and Channels views"
+  - "Search across the directory"
+  - "Category filters from news and sports to documentaries and webcams"
+  - "A continue-watching row"
 summary: "A directory of live TV channels by country and category, with search."
-demonstrates: "A large set of pages organised so each can be found."
 cover: ../../assets/abtv.jpg
 alt: "abtv live TV directory"
 ---
