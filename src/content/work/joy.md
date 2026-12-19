@@ -3,6 +3,7 @@ title: "Joy Leather"
 order: 3
 category: "E-commerce"
 scope: "Design and development"
+status: "Commissioned client work"
 features:
   - "Browsing by category: business, school, casual, boots, sandals, women and kids"
   - "Contact form that opens WhatsApp with the message prepared"

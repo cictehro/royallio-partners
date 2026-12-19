@@ -1,7 +1,7 @@
 ---
 const {overlay=false}=Astro.props;
 const p=Astro.url.pathname;
-const items=[['/services','Services'],['/work','Work'],['/about','About'],['/contact','Contact']];
+const items=[['/services','Services'],['/work','Work'],['/about','About'],['/insights','Insights'],['/contact','Contact']];
 ---
 <header class={overlay?'hd over':'hd'}><div class="w"><a class="logo" href="/">Royallio Partners</a>
 <nav class="dnav" aria-label="Main">{items.map(([h,t])=><a href={h} aria-current={p.startsWith(h)?'page':undefined}>{t}</a>)}<a class="btn" href="/contact">Let’s talk</a></nav>

@@ -4,7 +4,7 @@ const year=new Date().getFullYear();
 ---
 <footer><div class="w"><div class="fgrid">
 <div><a class="logo" href="/">Royallio Partners</a><p class="fdesc">A digital growth agency bringing strategy, marketing, digital experiences and technology together.</p></div>
-<div><h4>Navigate</h4><ul><li><a href="/services">Services</a></li><li><a href="/work">Work</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div><h4>Navigate</h4><ul><li><a href="/services">Services</a></li><li><a href="/work">Work</a></li><li><a href="/about">About</a></li><li><a href="/insights">Insights</a></li><li><a href="/contact">Contact</a></li></ul></div>
 <div><h4>Services</h4><ul><li><a href="/services#growth">Growth &amp; Marketing</a></li><li><a href="/services#experiences">Digital Experiences</a></li><li><a href="/services#technology">Technology &amp; Automation</a></li></ul></div>
-<div><h4>Contact</h4><ul><li>Kenya, working worldwide</li>{contact.email&&<li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}{contact.whatsapp&&<li><a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp</a></li>}<li><a href="/contact">Start a conversation</a></li></ul></div>
-</div><p class="fbase">© {year} Royallio Partners. All rights reserved.</p></div></footer>
+<div><h4>Contact</h4><ul>{contact.email&&<li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}{contact.whatsapp&&<li><a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp</a></li>}<li><a href="/contact">Start a conversation</a></li></ul></div>
+</div><p class="fbase">© {year} Royallio Partners. All rights reserved. <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms and conditions</a></p></div></footer>

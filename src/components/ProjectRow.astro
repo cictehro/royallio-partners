@@ -1,7 +1,0 @@
----
-import {Image} from 'astro:assets';
-const {entry,reverse=false}=Astro.props;
-const d=entry.data;
-const href=`/work/${entry.id}`;
----
-<div class={reverse?'proj r':'proj'}><figure><a href={href}><Image src={d.cover} alt={d.alt} widths={[640,960,1400]} sizes="(max-width: 900px) 100vw, 60vw" loading="lazy"/></a></figure><div><h3><a href={href}>{d.title}</a></h3><p>{d.summary}</p><h4>What it shows</h4><p>{d.demonstrates}</p><p><a class="alt" href={href}>Read the case study</a></p></div></div>
