@@ -12,6 +12,11 @@ features:
 summary: "An electronics store with search, twelve categories and promotions."
 cover: ../../assets/shop.jpg
 alt: "CMPS electronics storefront"
+details:
+  - src: ../../assets/details/shop-a.jpg
+    alt: "CMPS: opening screen"
+  - src: ../../assets/details/shop-b.jpg
+    alt: "CMPS: interface detail"
 ---
 
 A top bar states shipping coverage and the free shipping threshold. Search works across all products or within a category, beside the wishlist, cart, order tracking and sell-with-us links.

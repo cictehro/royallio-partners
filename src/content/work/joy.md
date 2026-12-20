@@ -12,6 +12,11 @@ features:
 summary: "An online shoe store with category browsing and WhatsApp contact."
 cover: ../../assets/joy.jpg
 alt: "Joy Leather storefront with category browsing"
+details:
+  - src: ../../assets/details/joy-a.jpg
+    alt: "Joy Leather: opening screen"
+  - src: ../../assets/details/joy-b.jpg
+    alt: "Joy Leather: interface detail"
 ---
 
 Customers browse by category: business, school, casual, boots, sandals, women and kids. The contact page asks what the message is about (a pair of shoes, an order or payment, sizing, or a visit) and opens WhatsApp with the message ready to send.

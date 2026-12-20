@@ -1,36 +1,68 @@
 ---
 import Base from '../layouts/Base.astro';
-import {contact,formEndpoint} from '../config';
+import Arrow from '../components/Arrow.astro';
 ---
 <Base title="Contact | Royallio Partners" description="Start a conversation with Royallio Partners about a project, an opportunity or a business challenge.">
-<section class="page"><div class="w two"><div><p class="label">Contact</p><h1>Start a <em>conversation.</em></h1><p class="lede">Tell us about your project, opportunity or business challenge. If you would like an audit of your current website first, choose Free audit below.</p>
-{(contact.email||contact.whatsapp)&&<p class="direct" style="margin-top:32px">{contact.email&&<a href={`mailto:${contact.email}`}>{contact.email}</a>}{contact.email&&contact.whatsapp&&<span> · </span>}{contact.whatsapp&&<a href={`https://wa.me/${contact.whatsapp}`}>WhatsApp</a>}</p>}</div>
-<form id="contact-form" class="cform" data-endpoint={formEndpoint} novalidate>
-{!formEndpoint&&<p class="note">This form is not connected to a destination yet, so it cannot send messages. {contact.email&&<span>Please email <a href={`mailto:${contact.email}`}>{contact.email}</a> in the meantime.</span>}</p>}
-<div class="fld2"><div class="fld"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div><div class="fld"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div></div>
-<div class="fld"><label for="company">Company or website</label><input id="company" name="company" type="text" autocomplete="organization"></div>
-<div class="fld"><label for="service">Service of interest</label><select id="service" name="service" required><option value="">Select one</option><option>Growth &amp; Marketing</option><option>Digital Experiences</option><option>Technology &amp; Automation</option><option>Free audit</option><option>Not sure yet</option></select></div>
-<div class="fld"><label for="message">Project description</label><textarea id="message" name="message" required></textarea></div>
-<div class="fld2"><div class="fld"><label for="budget">Budget range (optional)</label><select id="budget" name="budget"><option value="">Prefer to discuss</option><option>Under $2,000</option><option>$2,000 to $5,000</option><option>$5,000 to $15,000</option><option>$15,000 or more</option></select></div><div class="fld"><label for="time">Timeframe (optional)</label><select id="time" name="timeframe"><option value="">Not sure yet</option><option>As soon as possible</option><option>Within 3 months</option><option>Within 6 months</option><option>Just exploring</option></select></div></div>
-<input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div><button class="btn" type="submit" disabled={!formEndpoint}>Send message</button></div><p id="status" role="status" aria-live="polite"></p>
-</form></div></section>
+<section class="page"><div class="w contact"><div><p class="label">Contact</p><h1>Start a <em>conversation.</em></h1><p class="lede">Tell us about your project, opportunity or business challenge. We read every message and reply by email.</p><div class="note"><p>If you would like us to review your current website first, choose Free audit under Service of interest.</p></div></div>
+<div class="fcard" id="fcard"><form class="cform" id="cf" novalidate>
+<div class="f2"><div class="fld"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="e-name"><p class="err" id="e-name"></p></div><div class="fld"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="e-email"><p class="err" id="e-email"></p></div></div>
+<div class="fld"><label for="company">Company or website <i>(optional)</i></label><input id="company" name="company" type="text" autocomplete="organization" maxlength="200" aria-describedby="e-company"><p class="err" id="e-company"></p></div>
+<div class="fld"><label for="service">Service of interest</label><select id="service" name="service" required aria-describedby="e-service"><option value="">Select one</option><option>Growth &amp; Marketing</option><option>Digital Experiences</option><option>Technology &amp; Automation</option><option>Free audit</option><option>Not sure yet</option></select><p class="err" id="e-service"></p></div>
+<div class="fld"><label for="message">Project description</label><textarea id="message" name="message" maxlength="4000" required aria-describedby="e-message h-message"></textarea><p class="hint" id="h-message">A few sentences are plenty.</p><p class="err" id="e-message"></p></div>
+<div class="f2"><div class="fld"><label for="budget">Budget range <i>(optional)</i></label><select id="budget" name="budget"><option value="">Prefer to discuss</option><option>Under $2,000</option><option>$2,000 to $5,000</option><option>$5,000 to $15,000</option><option>$15,000 or more</option></select></div><div class="fld"><label for="timeframe">Timeframe <i>(optional)</i></label><select id="timeframe" name="timeframe"><option value="">Not sure yet</option><option>As soon as possible</option><option>Within 3 months</option><option>Within 6 months</option><option>Just exploring</option></select></div></div>
+<div class="fld"><label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" name="consent" value="yes" aria-describedby="e-consent"><span>I agree to Royallio Partners using these details to reply to my enquiry. Read the <a href="/privacy">privacy policy</a>.</span></label><p class="err" id="e-consent"></p></div>
+<input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="ts" value="">
+<button class="btn" type="submit"><span>Send message</span><Arrow/></button>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+</form>
+<div class="sent" id="sent" tabindex="-1"><h2>Thank you.</h2><p>Your message has been sent. We will reply to the email address you gave.</p></div></div></div></section>
 <script>
-const f=document.getElementById('contact-form') as HTMLFormElement;
-const s=document.getElementById('status') as HTMLElement;
-const b=f.querySelector('button[type=submit]') as HTMLButtonElement;
-const ep=f.dataset.endpoint||'';
-f.addEventListener('submit',async e=>{
-e.preventDefault();
-if(!ep)return;
-if(!f.reportValidity())return;
-b.disabled=true;
-s.textContent='Sending…';
+const f=document.getElementById('cf') as HTMLFormElement;
+const st=document.getElementById('status') as HTMLElement;
+const card=document.getElementById('fcard') as HTMLElement;
+const btn=f.querySelector('button[type=submit]') as HTMLButtonElement;
+const lab=btn.querySelector('span') as HTMLElement;
+(f.elements.namedItem('ts') as HTMLInputElement).value=String(Date.now());
+const EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+function show(errs:Record<string,string>){
+document.querySelectorAll('.err').forEach(e=>{e.textContent=''});
+f.querySelectorAll('[aria-invalid]').forEach(e=>e.removeAttribute('aria-invalid'));
+let first:HTMLElement|null=null;
+for(const k in errs){
+const el=f.elements.namedItem(k) as HTMLElement|null;
+const m=document.getElementById('e-'+k);
+if(el){el.setAttribute('aria-invalid','true');if(!first)first=el}
+if(m)m.textContent=errs[k];
+}
+first?.focus();
+}
+function check(d:FormData){
+const e:Record<string,string>={};
+const g=(k:string)=>String(d.get(k)||'').trim();
+if(g('name').length<2)e.name='Enter your name.';
+if(!EMAIL.test(g('email')))e.email='Enter a valid email address.';
+if(!g('service'))e.service='Choose a service.';
+if(g('message').length<10)e.message='Tell us a little more, at least 10 characters.';
+if(d.get('consent')!=='yes')e.consent='Please confirm to continue.';
+return e;
+}
+f.addEventListener('submit',async ev=>{
+ev.preventDefault();
+const d=new FormData(f);
+const errs=check(d);
+show(errs);
+if(Object.keys(errs).length){st.textContent='Please correct the highlighted fields.';return}
+btn.disabled=true;lab.textContent='Sending…';st.textContent='';
 try{
-const r=await fetch(ep,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
-if(r.ok){f.reset();s.textContent='Thank you. Your message has been sent.'}else{s.textContent='Your message could not be sent. Please try again.'}
-}catch{s.textContent='Your message could not be sent. Check your connection and try again.'}
-b.disabled=false;
+const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(d.entries()))});
+const j=await r.json().catch(()=>({ok:false}));
+if(r.ok&&j.ok){card.classList.add('done');f.reset();(document.getElementById('sent') as HTMLElement).focus();return}
+if(r.status===422&&j.errors){show(j.errors);st.textContent='Please correct the highlighted fields.'}
+else if(r.status===429){st.textContent='Too many messages from this connection. Please try again later.'}
+else{st.textContent='Your message could not be sent. Please try again in a moment.'}
+}catch{st.textContent='Your message could not be sent. Check your connection and try again.'}
+btn.disabled=false;lab.textContent='Send message';
 });
 </script>
 </Base>

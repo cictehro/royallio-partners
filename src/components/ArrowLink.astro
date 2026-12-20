@@ -1,0 +1,5 @@
+---
+import Arrow from './Arrow.astro';
+const {href}=Astro.props;
+---
+<a class="lnk" href={href}><span><slot/></span><Arrow/></a>

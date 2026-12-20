@@ -15,6 +15,11 @@ alt: "Royallio Financial Intelligence landing page with live markets panel"
 gallery:
   - src: ../../assets/financial-screener.jpg
     alt: "Royallio Financial Intelligence stock screener with filters and results table"
+details:
+  - src: ../../assets/details/financial-a.jpg
+    alt: "Royallio Financial Intelligence: opening screen"
+  - src: ../../assets/details/financial-b.jpg
+    alt: "Royallio Financial Intelligence: interface detail"
 ---
 
 A live ticker runs across the top of the site. The hero panel lists index levels for Nairobi, Johannesburg, Cairo and Lagos, alongside Bitcoin and gold, with an AI signal line beneath.

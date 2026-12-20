@@ -4,5 +4,5 @@ const p=Astro.url.pathname;
 const items=[['/services','Services'],['/work','Work'],['/about','About'],['/insights','Insights'],['/contact','Contact']];
 ---
 <header class={overlay?'hd over':'hd'}><div class="w"><a class="logo" href="/">Royallio Partners</a>
-<nav class="dnav" aria-label="Main">{items.map(([h,t])=><a href={h} aria-current={p.startsWith(h)?'page':undefined}>{t}</a>)}<a class="btn" href="/contact">Let’s talk</a></nav>
-<details class="menu"><summary>Menu</summary><div class="sheet">{items.map(([h,t])=><a href={h}>{t}</a>)}<a class="btn" href="/contact">Let’s talk</a></div></details></div></header>
+<nav class="dnav" aria-label="Main">{items.map(([h,t])=><a href={h} aria-current={p.startsWith(h)?'page':undefined}>{t}</a>)}<a class="btn sm" href="/contact">Let’s talk</a></nav>
+<details class="menu"><summary><span class="mo">Menu</span><span class="mc">Close</span></summary><div class="sheet">{items.map(([h,t])=><a href={h}>{t}</a>)}<a class="btn" href="/contact">Let’s talk</a></div></details></div></header>

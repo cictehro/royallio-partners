@@ -11,6 +11,11 @@ features:
 summary: "A reading platform with a library, genres and four languages."
 cover: ../../assets/playbook.jpg
 alt: "PromptPlaybook reading platform"
+details:
+  - src: ../../assets/details/playbook-a.jpg
+    alt: "PromptPlaybook: opening screen"
+  - src: ../../assets/details/playbook-b.jpg
+    alt: "PromptPlaybook: interface detail"
 ---
 
 The landing page leads with a bold serif headline, a library entry point and a short explanation of how the platform works.

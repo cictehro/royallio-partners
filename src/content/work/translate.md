@@ -10,6 +10,11 @@ features:
 summary: "A translation tool with side-by-side panels and language switching."
 cover: ../../assets/translate.jpg
 alt: "Translate language studio"
+details:
+  - src: ../../assets/details/translate-a.jpg
+    alt: "Translate: opening screen"
+  - src: ../../assets/details/translate-b.jpg
+    alt: "Translate: interface detail"
 ---
 
 Text goes in on the left and the translation appears on the right, with a swap control between the two languages.

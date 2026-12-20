@@ -12,6 +12,11 @@ features:
 summary: "A dashboard for deploying AI agents, with a marketplace and team roles."
 cover: ../../assets/marble.jpg
 alt: "Marble AI agent dashboard"
+details:
+  - src: ../../assets/details/marble-a.jpg
+    alt: "Marble: opening screen"
+  - src: ../../assets/details/marble-b.jpg
+    alt: "Marble: interface detail"
 ---
 
 Marble gives each workspace a dashboard of active agents and usage, a marketplace of ready-made agents for sales, support, HR, legal and finance, and a team page where members are invited with defined roles.

@@ -11,6 +11,11 @@ features:
 summary: "A student marketplace for Maseno University. Buyers contact sellers by WhatsApp or phone."
 cover: ../../assets/msu.jpg
 alt: "MSU Joint student marketplace"
+details:
+  - src: ../../assets/details/msu-a.jpg
+    alt: "MSU Joint: opening screen"
+  - src: ../../assets/details/msu-b.jpg
+    alt: "MSU Joint: interface detail"
 ---
 
 Products are grouped into electronics, phones, accommodation, clothing and other, with featured listings priced in Kenyan shillings.
