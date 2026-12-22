@@ -3,6 +3,9 @@ title: "Royallio Properties"
 order: 1
 category: "Websites"
 scope: "Design and development"
+capabilities:
+  - "UI/UX design"
+  - "Website development"
 features:
   - "Statement-led landing page with large photography"
   - "Navigation to residences, heritage and enquiry"

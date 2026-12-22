@@ -3,6 +3,9 @@ title: "abtv"
 order: 8
 category: "Digital platforms"
 scope: "Design and development"
+capabilities:
+  - "Website development"
+  - "UI/UX design"
 features:
   - "For you, Countries and Channels views"
   - "Search across the directory"

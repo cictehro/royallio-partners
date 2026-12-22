@@ -3,6 +3,10 @@ title: "Joy Leather"
 order: 3
 category: "E-commerce"
 scope: "Design and development"
+capabilities:
+  - "E-commerce"
+  - "UI/UX design"
+  - "Website development"
 status: "Commissioned client work"
 features:
   - "Browsing by category: business, school, casual, boots, sandals, women and kids"

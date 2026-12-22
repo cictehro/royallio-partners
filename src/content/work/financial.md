@@ -3,6 +3,10 @@ title: "Royallio Financial Intelligence"
 order: 5
 category: "Digital platforms"
 scope: "Design and development"
+capabilities:
+  - "Custom web applications"
+  - "Data dashboards"
+  - "AI integration"
 features:
   - "Live ticker across African and global markets"
   - "Stock screener filtered by exchange, sector, market capitalisation, P/E and dividend"

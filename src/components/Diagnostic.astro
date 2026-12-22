@@ -1,0 +1,39 @@
+---
+import Arrow from './Arrow.astro';
+const items=[
+{k:'discover',q:'We need more people to discover us.',t:'Your audience may not be reaching you.',i:'The right audience may not be finding you, or you may not be visible where they search and compare.',v:'Search visibility for the terms your customers use, where competitors appear, and which channels reach your audience today.',c:'Search engine optimisation, paid advertising, content marketing, social media',n:'A review of your current visibility and the audiences you most want to reach.'},
+{k:'audience',q:'We reach plenty of people, but not the right ones.',t:'Your targeting may be off.',i:'Attention may be going to people who will never buy, or your message may attract the wrong audience.',v:'Who your best customers are, where they look, and whether your channels and message are aimed at them.',c:'Audience research, brand positioning, paid advertising, content marketing, campaign management',n:'A definition of your ideal customer, checked against who you reach today.'},
+{k:'offer',q:'Customers don’t seem to grasp what we offer.',t:'Your offer may be unclear.',i:'The offer may be hard to understand quickly, or described in terms that matter to you more than to the buyer.',v:'How a first-time visitor would describe what you do, what they are promised, and what is missing.',c:'Brand strategy and positioning, website messaging, content marketing, landing pages',n:'A plain-language review of how your offer reads to someone meeting it for the first time.'},
+{k:'trust',q:'Prospects hesitate. They don’t trust us yet.',t:'Your proof may be thin or hard to find.',i:'Prospects may lack evidence that you can deliver, or the evidence may be hidden or out of date.',v:'What proof you show, where it appears, whether it is verifiable, and what competitors show instead.',c:'Case studies, content marketing, brand strategy, website development',n:'A review of the proof you have and where it should appear in the customer journey.'},
+{k:'convert',q:'Our website isn’t converting visitors.',t:'Visitors may not be finding a reason to act.',i:'Visitors may not understand your value quickly, or the path to getting in touch may have too much friction.',v:'Where visitors leave, how clear the first screen is, behaviour on a phone, and how forms and pages perform.',c:'Conversion optimisation, UX design, website development, landing pages, analytics',n:'A website audit covering clarity, speed, mobile layout and the path to contact.'},
+{k:'connect',q:'Our marketing feels disconnected.',t:'Your channels may be working alone.',i:'Channels may be running without a shared plan, so attention does not carry through to enquiries and customers.',v:'How each channel hands over to the next, which numbers each is judged by, and where leads go after the first touch.',c:'Digital strategy, campaign management, analytics, CRM integration',n:'A map of your current activity against one customer journey, with the gaps marked.'},
+{k:'process',q:'Our internal processes need improvement.',t:'Manual work may be slowing you down.',i:'Manual work and disconnected systems may be slowing follow-up and hiding information you need.',v:'Which tasks are repeated by hand, where customer data lives, and which tools should talk to each other.',c:'CRM implementation and integration, workflow automation, data dashboards, API integrations, AI implementation',n:'A walk-through of one process from start to finish to find what to simplify first.'},
+{k:'strategy',q:'We need a clearer digital growth strategy.',t:'You may have initiatives but no order of priority.',i:'There may be several initiatives running with no agreed order of priority, and no shared view of what matters most.',v:'What is already running, what each part costs and returns, and which goals matter most this year.',c:'Digital strategy, brand strategy, analytics, digital transformation',n:'A prioritised plan that ranks the opportunities and recommends what to do first.'}
+];
+---
+<div class="dx" id="dx"><div><p class="label">Find your starting point</p><h2>Where is your growth getting <em>stuck?</em></h2><p class="lede" style="margin-top:var(--s3)">Choose the statement closest to your situation. You will see a starting hypothesis and what is worth looking at. No details needed.</p>
+<div class="dx-opts" role="radiogroup" aria-label="Where is your growth getting stuck?">{items.map(x=><button type="button" role="radio" aria-checked="false" data-k={x.k}><span>{x.q}</span><Arrow/></button>)}</div></div>
+<div class="dx-panel" id="dx-panel" aria-live="polite"><p class="dx-hint">Choose the option closest to your situation.</p>
+{items.map(x=><div class="dxp" data-k={x.k}><p class="label" style="color:var(--sage)">Initial hypothesis</p><h3>{x.t}</h3><h4>What it may indicate</h4><p>{x.i}</p><h4>What is worth investigating</h4><p>{x.v}</p><h4>Capabilities that may help</h4><p>{x.c}</p><h4>A sensible next step</h4><p>{x.n}</p><div class="cta"><a class="btn" href={`/contact?topic=${x.k}`}>Talk this through<Arrow/></a></div><p class="dx-note">This is a starting hypothesis from one answer, not a diagnosis of your business. A real diagnosis needs a conversation and evidence. The guidance above is yours either way.</p></div>)}
+</div></div>
+<script>
+const opts=Array.from(document.querySelectorAll<HTMLButtonElement>('#dx .dx-opts button'));
+const panel=document.getElementById('dx-panel') as HTMLElement;
+const ps=Array.from(panel.querySelectorAll<HTMLElement>('.dxp'));
+function pick(b:HTMLButtonElement,focus:boolean){
+opts.forEach(o=>{o.setAttribute('aria-checked',String(o===b));o.tabIndex=o===b?0:-1});
+ps.forEach(p=>p.classList.toggle('on',p.dataset.k===b.dataset.k));
+panel.classList.add('has');
+if(focus)b.focus();
+if(window.innerWidth<=1024&&!matchMedia('(prefers-reduced-motion: reduce)').matches)panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+opts.forEach((b,i)=>{
+b.tabIndex=i===0?0:-1;
+b.addEventListener('click',()=>pick(b,false));
+b.addEventListener('keydown',e=>{
+const k=e.key;
+if(k==='ArrowDown'||k==='ArrowRight'){e.preventDefault();pick(opts[(i+1)%opts.length],true)}
+if(k==='ArrowUp'||k==='ArrowLeft'){e.preventDefault();pick(opts[(i+opts.length-1)%opts.length],true)}
+});
+});
+</script>

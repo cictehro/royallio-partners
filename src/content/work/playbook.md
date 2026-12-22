@@ -3,6 +3,9 @@ title: "PromptPlaybook"
 order: 2
 category: "Digital platforms"
 scope: "Design and development"
+capabilities:
+  - "UI/UX design"
+  - "Website development"
 features:
   - "Editorial landing page with a library entry point"
   - "An explanation of how the platform works"

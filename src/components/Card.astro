@@ -4,4 +4,4 @@ import Arrow from './Arrow.astro';
 const {entry,sizes='(max-width: 900px) 100vw, 600px'}=Astro.props;
 const d=entry.data;
 ---
-<a class="card" href={`/work/${entry.id}`} data-cat={d.category}><div class="fig"><Image class="shot" src={d.cover} alt={d.alt} widths={[640,960,1400]} sizes={sizes} loading="lazy"/></div><div class="tx"><p class="cat">{d.category}</p><h3 class="pt">{d.title}</h3><p>{d.summary}</p><span class="go">View project<Arrow/></span></div></a>
+<a class="card" href={`/work/${entry.id}`} data-cat={d.category}><div class="fig"><Image class="shot" src={d.cover} alt={d.alt} widths={[640,960,1400]} sizes={sizes} loading="lazy"/></div><div class="tx"><p class="cat">{d.category}{d.status?` · ${d.status}`:''}</p><h3 class="pt">{d.title}</h3><p>{d.summary}</p>{d.capabilities.length>0&&<p class="capline">{d.capabilities.join(' · ')}</p>}<span class="go">View project<Arrow/></span></div></a>

@@ -3,6 +3,9 @@ title: "MSU Joint"
 order: 7
 category: "Digital platforms"
 scope: "Design and development"
+capabilities:
+  - "Website development"
+  - "UI/UX design"
 features:
   - "Listings in electronics, phones, accommodation, clothing and other"
   - "Featured products priced in Kenyan shillings"

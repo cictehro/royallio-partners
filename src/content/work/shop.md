@@ -3,6 +3,10 @@ title: "CMPS"
 order: 6
 category: "E-commerce"
 scope: "Design and development"
+capabilities:
+  - "E-commerce"
+  - "UI/UX design"
+  - "Website development"
 features:
   - "Search across all products or within a category"
   - "Twelve product categories"

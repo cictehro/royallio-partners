@@ -3,6 +3,9 @@ title: "Passe"
 order: 9
 category: "Digital platforms"
 scope: "Design and development"
+capabilities:
+  - "Website development"
+  - "UI/UX design"
 features:
   - "Passport search with rank and mobility score"
   - "World map coloured by visa requirement"

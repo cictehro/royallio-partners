@@ -3,6 +3,10 @@ title: "Marble"
 order: 4
 category: "Automation and technology"
 scope: "Design and development"
+capabilities:
+  - "Custom web applications"
+  - "AI integration"
+  - "Data dashboards"
 features:
   - "Workspace dashboard with agent activity and usage"
   - "Agent marketplace for sales, support, HR, legal and finance"

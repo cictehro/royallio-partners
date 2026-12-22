@@ -3,6 +3,9 @@ title: "Translate"
 order: 10
 category: "Software and applications"
 scope: "Design and development"
+capabilities:
+  - "Custom web applications"
+  - "UI/UX design"
 features:
   - "Side-by-side input and output panels"
   - "Language swap control"
