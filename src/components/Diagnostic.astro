@@ -13,7 +13,7 @@ const items=[
 <div class="dx" id="dx"><div><p class="label">Business growth assessment</p><h2>Identify your next growth priority.</h2><p class="lede" style="margin-top:var(--s3)">Select the area you want to improve. Explore the opportunities and discover where focused attention could make a difference.</p>
 <div class="dx-opts" role="radiogroup" aria-label="Area you want to improve">{items.map(x=><button type="button" role="radio" aria-checked="false" data-k={x.k}><span>{x.q}</span><Arrow/></button>)}</div></div>
 <div class="dx-panel" id="dx-panel" aria-live="polite"><p class="dx-hint">Choose the option closest to your situation.</p>
-{items.map(x=><div class="dxp" data-k={x.k}><div class="dx-main"><p class="dx-topic">{x.t}</p><h3>{x.h}</h3><p>{x.i}</p><h4>Our expertise</h4><ul>{x.e.map(e=><li>{e}</li>)}</ul></div><div class="dx-result"><h4>The result</h4><p>{x.r}</p></div><div class="dx-close"><p>Every business has different priorities. Tell us what you’re looking to achieve, and let’s explore how we can help.</p><a class="btn" href={`/contact?topic=${x.k}`}>Discuss your requirements<Arrow/></a></div></div>)}
+{items.map(x=><div class="dxp" data-k={x.k}><div class="dx-main"><p class="dx-topic">{x.t}</p><h3>{x.h}</h3><p>{x.i}</p><h4>Our expertise</h4><ul>{x.e.map(e=><li>{e}</li>)}</ul></div><div class="dx-result"><h4>The result</h4><p>{x.r}</p></div><div class="dx-close"><p>Tell us what you’re looking to achieve, and we’ll explore a clear path.</p><a class="btn" href={`/contact?topic=${x.k}`}>Discuss your requirements<Arrow/></a></div></div>)}
 </div></div>
 <script>
 const opts=Array.from(document.querySelectorAll<HTMLButtonElement>('#dx .dx-opts button'));
