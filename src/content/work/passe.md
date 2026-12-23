@@ -7,12 +7,14 @@ capabilities:
   - "Website development"
   - "UI/UX design"
 features:
-  - "Passport search with rank and mobility score"
-  - "World map coloured by visa requirement"
-  - "Destinations list with the requirement for each country"
-  - "Side-by-side comparison"
-  - "Citizenship and residency by investment programmes"
-summary: "A passport index with a world visa map, rankings and comparison."
+  - "Passport search"
+  - "Mobility rankings"
+  - "Visa requirement map"
+  - "Destination information"
+  - "Passport comparison"
+summary: "A passport comparison platform with global mobility rankings and visa information."
+headline: "Compare passports and explore global mobility."
+description: "A passport information platform featuring mobility rankings, destination requirements and passport comparisons."
 cover: ../../assets/passe.jpg
 alt: "Passe passport and mobility index"
 details:
@@ -22,6 +24,4 @@ details:
     alt: "Passe: interface detail"
 ---
 
-Visitors search for their passport and see its rank, mobility score and a world map coloured by visa requirement. A destinations list shows the requirement for each country.
-
-The index also ranks the top passports, compares two passports side by side, and lists citizenship and residency by investment programmes.
+We built a search that shows each passport’s rank, mobility score and a world map coloured by visa requirement, plus a side-by-side comparison.

@@ -7,11 +7,14 @@ capabilities:
   - "UI/UX design"
   - "Website development"
 features:
-  - "Statement-led landing page with large photography"
-  - "Navigation to residences, heritage and enquiry"
-  - "Currency and language selection"
-  - "A portfolio figures strip"
-summary: "A property portfolio site with residences, heritage and enquiry pages, plus currency and language selection."
+  - "Large property photography"
+  - "Residence and heritage pages"
+  - "Currency selection"
+  - "Language selection"
+  - "Enquiry pages"
+summary: "A property website with residence pages, portfolio information and enquiry features."
+headline: "A website that brings a property portfolio to life."
+description: "A property website designed to showcase residences, share portfolio information and help visitors make enquiries."
 cover: ../../assets/properties.jpg
 alt: "Royallio Properties luxury property site"
 details:
@@ -21,6 +24,4 @@ details:
     alt: "Royallio Properties: interface detail"
 ---
 
-The site opens on a statement of standard and large property photography, with navigation to residences, heritage and enquiry.
-
-Visitors can switch currency and language, and a figures strip summarises the portfolio at a glance.
+We designed and built a property site that leads with large photography and takes visitors to residences, heritage and enquiry pages. They can also pick their currency and language.

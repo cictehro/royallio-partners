@@ -7,11 +7,15 @@ capabilities:
   - "Website development"
   - "UI/UX design"
 features:
-  - "For you, Countries and Channels views"
-  - "Search across the directory"
-  - "Category filters from news and sports to documentaries and webcams"
-  - "A continue-watching row"
-summary: "A directory of live TV channels by country and category, with search."
+  - "Personalised channel view"
+  - "Country directory"
+  - "Alphabetical browsing"
+  - "Category filters"
+  - "Search"
+  - "Continue-watching section"
+summary: "A directory for finding live TV channels by country and category."
+headline: "Find live TV channels in one place."
+description: "A channel directory that helps viewers explore live TV by country, category and channel name."
 cover: ../../assets/abtv.jpg
 alt: "abtv live TV directory"
 details:
@@ -21,6 +25,4 @@ details:
     alt: "abtv: interface detail"
 ---
 
-The directory is organised three ways: a personalised For you view, a full country list and an alphabetical channel list. Channels also filter by category, from news and sports to documentaries, education and webcams.
-
-Search runs across all of it, and a continue watching row brings viewers back to where they left off.
+We designed and built a directory with three ways in: a personalised view, a country list and an alphabetical channel list.

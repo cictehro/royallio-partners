@@ -8,12 +8,14 @@ capabilities:
   - "AI integration"
   - "Data dashboards"
 features:
-  - "Workspace dashboard with agent activity and usage"
-  - "Agent marketplace for sales, support, HR, legal and finance"
-  - "Team page with invitations and roles"
-  - "Help centre with frequently asked questions"
-  - "Sign-in and account creation"
-summary: "A dashboard for deploying AI agents, with a marketplace and team roles."
+  - "Agent activity dashboard"
+  - "Agent marketplace"
+  - "Team invitations and roles"
+  - "Help centre"
+  - "Account management"
+summary: "An AI-agent workspace with a dashboard, marketplace and team management."
+headline: "One workspace for managing AI agents."
+description: "A dashboard for exploring AI agents, checking usage and managing team access."
 cover: ../../assets/marble.jpg
 alt: "Marble AI agent dashboard"
 details:
@@ -23,6 +25,4 @@ details:
     alt: "Marble: interface detail"
 ---
 
-Marble gives each workspace a dashboard of active agents and usage, a marketplace of ready-made agents for sales, support, HR, legal and finance, and a team page where members are invited with defined roles.
-
-Sign-in, account creation and a help centre with frequently asked questions complete the product.
+We designed and built a workspace with a dashboard, a marketplace of agents for sales, support, HR, legal and finance, and a team page with invitations and roles.

@@ -7,13 +7,15 @@ capabilities:
   - "E-commerce"
   - "UI/UX design"
   - "Website development"
-status: "Commissioned client work"
+status: "Client project"
 features:
-  - "Browsing by category: business, school, casual, boots, sandals, women and kids"
-  - "Contact form that opens WhatsApp with the message prepared"
-  - "Opening hours with an open-now indicator"
-  - "Product enquiries sent straight to WhatsApp"
-summary: "An online shoe store with category browsing and WhatsApp contact."
+  - "Product categories"
+  - "WhatsApp enquiries"
+  - "Order and payment enquiries"
+  - "Store opening-hours information"
+summary: "An online shoe store with product categories and direct WhatsApp contact."
+headline: "A simpler way to shop for shoes online."
+description: "An online shoe store that lets customers browse by category and contact the shop directly."
 cover: ../../assets/joy.jpg
 alt: "Joy Leather storefront with category browsing"
 details:
@@ -23,6 +25,4 @@ details:
     alt: "Joy Leather: interface detail"
 ---
 
-Customers browse by category: business, school, casual, boots, sandals, women and kids. The contact page asks what the message is about (a pair of shoes, an order or payment, sizing, or a visit) and opens WhatsApp with the message ready to send.
-
-Opening hours show whether the shop is open right now, so a visitor knows when to expect an answer.
+We built a store where customers browse business, school, casual, boots, sandals, women’s and kids’ shoes. The contact page opens WhatsApp with the message ready to send.

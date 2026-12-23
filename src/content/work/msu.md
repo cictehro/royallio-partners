@@ -7,11 +7,14 @@ capabilities:
   - "Website development"
   - "UI/UX design"
 features:
-  - "Listings in electronics, phones, accommodation, clothing and other"
-  - "Featured products priced in Kenyan shillings"
-  - "Direct contact with sellers by WhatsApp or phone"
-  - "A clear path to become a seller"
-summary: "A student marketplace for Maseno University. Buyers contact sellers by WhatsApp or phone."
+  - "Product categories"
+  - "Featured listings"
+  - "Kenyan shilling prices"
+  - "Direct seller contact"
+  - "Seller registration prompt"
+summary: "A marketplace where Maseno University students can browse listings and contact sellers."
+headline: "A marketplace for the Maseno University community."
+description: "A student marketplace where buyers can browse products and contact sellers directly."
 cover: ../../assets/msu.jpg
 alt: "MSU Joint student marketplace"
 details:
@@ -21,6 +24,4 @@ details:
     alt: "MSU Joint: interface detail"
 ---
 
-Products are grouped into electronics, phones, accommodation, clothing and other, with featured listings priced in Kenyan shillings.
-
-The flow is three steps: browse products, contact the seller directly, then meet and exchange. A call to action invites students to become sellers.
+We built a simple flow: browse products, contact the seller by WhatsApp or phone, then meet and exchange.
