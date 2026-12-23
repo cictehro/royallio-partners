@@ -2,26 +2,25 @@
 import Base from '../layouts/Base.astro';
 import Arrow from '../components/Arrow.astro';
 ---
-<Base title="Contact | Royallio Partners" description="Tell us about your business, what you’re trying to achieve and what’s getting in the way.">
-<section class="page"><div class="w contact"><div><p class="label">Let’s talk</p><h1>Tell us what you’d like to <em>improve.</em></h1><p class="lede">Tell us about your business, what you’re trying to achieve and what’s getting in the way. We’ll read your message and get back to you.</p>
+<Base title="Contact | Royallio Partners" description="Whether you’re planning a new initiative, strengthening your digital presence or looking for a long-term digital partner, our team is ready to hear from you.">
+<section class="page"><div class="w contact"><div><p class="label">Contact Royallio Partners</p><h1>Let’s discuss your business objectives.</h1><p class="lede">Whether you’re planning a new initiative, strengthening your digital presence or looking for a long-term digital partner, our team is ready to hear from you.</p>
 <p class="label" style="margin-top:var(--s6)">What happens next</p>
-<ol class="after"><li><span class="n">01</span><p><strong>We read your message.</strong><br>We’ll review what you’ve shared and contact you by email.</p></li><li><span class="n">02</span><p><strong>We talk.</strong><br>We’ll discuss your business, your goals and what you need.</p></li><li><span class="n">03</span><p><strong>We make a plan.</strong><br>If there’s a good fit, we’ll explain what we recommend and provide a written scope and price.</p></li></ol></div>
+<ol class="after"><li><span class="n">01</span><p><strong>Initial enquiry</strong><br>Share your requirements and tell us about your business.</p></li><li><span class="n">02</span><p><strong>Discussion</strong><br>We review your needs and arrange a conversation to understand the opportunity.</p></li><li><span class="n">03</span><p><strong>Proposal</strong><br>Where there is a good fit, we outline the recommended work, scope and associated costs.</p></li></ol></div>
 <div class="fcard" id="fcard"><form class="cform" id="cf" novalidate>
-<div class="f2"><div class="fld"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="e-name"><p class="err" id="e-name"></p></div><div class="fld"><label for="email">Your email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="e-email"><p class="err" id="e-email"></p></div></div>
-<div class="fld"><label for="business">Business name</label><input id="business" name="business" type="text" autocomplete="organization" maxlength="200" required aria-describedby="e-business"><p class="err" id="e-business"></p></div>
-<div class="fld"><label for="site">Website or social page <i>(optional)</i></label><input id="site" name="site" type="text" inputmode="url" autocomplete="url" maxlength="200" aria-describedby="e-site"><p class="err" id="e-site"></p></div>
-<div class="fld"><label for="goal">What would you like to achieve?</label><textarea id="goal" name="goal" maxlength="4000" required aria-describedby="e-goal h-goal"></textarea><p class="hint" id="h-goal">A few sentences are plenty.</p><p class="err" id="e-goal"></p></div>
-<div class="fld"><label for="blocker">What’s getting in the way? <i>(optional)</i></label><textarea id="blocker" name="blocker" maxlength="4000" style="min-height:110px" aria-describedby="e-blocker"></textarea><p class="err" id="e-blocker"></p></div>
-<div class="fld"><label for="tried">What have you tried so far? <i>(optional)</i></label><textarea id="tried" name="tried" maxlength="4000" style="min-height:110px" aria-describedby="e-tried"></textarea><p class="err" id="e-tried"></p></div>
-<div class="fld"><label for="timeframe">When would you like to start? <i>(optional)</i></label><select id="timeframe" name="timeframe"><option value="">Not sure yet</option><option>As soon as possible</option><option>Within 3 months</option><option>Within 6 months</option><option>Just exploring</option></select></div>
-<fieldset class="fld" style="border:0;padding:0;margin:0"><legend class="fldl" style="font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:0;margin-bottom:var(--s2)">What kind of help do you think you need? <i style="font-style:normal;font-weight:500;letter-spacing:.06em;text-transform:none;margin-left:6px">(optional)</i></legend><div class="chkgrp"><label><input type="checkbox" name="interests" value="Marketing"><span>Marketing</span></label><label><input type="checkbox" name="interests" value="Website"><span>Website</span></label><label><input type="checkbox" name="interests" value="E-commerce"><span>E-commerce</span></label><label><input type="checkbox" name="interests" value="Business automation"><span>Business automation</span></label><label><input type="checkbox" name="interests" value="Custom software"><span>Custom software</span></label><label><input type="checkbox" name="interests" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset>
+<h3>Tell us about your requirements.</h3>
+<div class="f2"><div class="fld"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="e-name"><p class="err" id="e-name"></p></div><div class="fld"><label for="email">Business email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="e-email"><p class="err" id="e-email"></p></div></div>
+<div class="fld"><label for="business">Business or organisation</label><input id="business" name="business" type="text" autocomplete="organization" maxlength="200" required aria-describedby="e-business"><p class="err" id="e-business"></p></div>
+<div class="fld"><label for="site">Website <i>(optional)</i></label><input id="site" name="site" type="text" inputmode="url" autocomplete="url" maxlength="200" aria-describedby="e-site"><p class="err" id="e-site"></p></div>
+<div class="fld"><label for="area">Primary area of interest <i>(optional)</i></label><select id="area" name="area"><option value="">Select an area</option><option>Brand strategy and marketing</option><option>Website design and development</option><option>E-commerce</option><option>Technology and automation</option><option>Multiple services</option><option>Other</option></select><p class="err" id="e-area"></p></div>
+<div class="fld"><label for="goal">Project objectives</label><textarea id="goal" name="goal" maxlength="4000" required aria-describedby="e-goal"></textarea><p class="err" id="e-goal"></p></div>
+<div class="fld"><label for="more">Additional information <i>(optional)</i></label><textarea id="more" name="more" maxlength="4000" style="min-height:110px" aria-describedby="e-more"></textarea><p class="err" id="e-more"></p></div>
 <div class="fld"><label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" name="consent" value="yes" aria-describedby="e-consent"><span>I agree to Royallio Partners using my details to respond to this enquiry. See our <a href="/privacy">Privacy Policy</a>.</span></label><p class="err" id="e-consent"></p></div>
 <input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
 <input type="hidden" name="ts" value="">
-<button class="btn" type="submit"><span>Send enquiry</span><Arrow/></button>
+<button class="btn" type="submit"><span>Submit enquiry</span><Arrow/></button>
 <p class="status" id="status" role="status" aria-live="polite"></p>
 </form>
-<div class="sent" id="sent" tabindex="-1"><h2>Thanks for reaching out.</h2><p>We’ve received your message and will contact you by email.</p></div></div></div></section>
+<div class="sent" id="sent" tabindex="-1"><h2>Thank you for contacting Royallio Partners. Your enquiry has been received.</h2><p>Our team will review your submission and contact you using the details provided.</p></div></div></div></section>
 <script>
 const f=document.getElementById('cf') as HTMLFormElement;
 const st=document.getElementById('status') as HTMLElement;
@@ -30,8 +29,8 @@ const btn=f.querySelector('button[type=submit]') as HTMLButtonElement;
 const lab=btn.querySelector('span') as HTMLElement;
 (f.elements.namedItem('ts') as HTMLInputElement).value=String(Date.now());
 const topic=new URLSearchParams(location.search).get('topic');
-const map:Record<string,string[]>={find:['Marketing'],audience:['Marketing'],offer:['Marketing'],convert:['Website'],followup:['Business automation'],connect:['Marketing','Business automation'],focus:['Not sure yet']};
-if(topic&&map[topic])f.querySelectorAll<HTMLInputElement>('input[name=interests]').forEach(i=>{i.checked=map[topic].includes(i.value)});
+const map:Record<string,string>={find:'Brand strategy and marketing',audience:'Brand strategy and marketing',offer:'Brand strategy and marketing',convert:'Website design and development',followup:'Technology and automation',connect:'Technology and automation',focus:'Multiple services'};
+if(topic&&map[topic])(f.elements.namedItem('area') as HTMLSelectElement).value=map[topic];
 const EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 function show(errs:Record<string,string>){
 document.querySelectorAll('.err').forEach(e=>{e.textContent=''});
@@ -63,17 +62,16 @@ show(errs);
 if(Object.keys(errs).length){st.textContent='Please correct the highlighted fields.';return}
 btn.disabled=true;lab.textContent='Sending…';st.textContent='';
 const payload:Record<string,unknown>={};
-['name','email','business','site','goal','blocker','tried','timeframe','consent','website_url','ts'].forEach(k=>{payload[k]=d.get(k)});
-payload.interests=d.getAll('interests');
+['name','email','business','site','area','goal','more','consent','website_url','ts'].forEach(k=>{payload[k]=d.get(k)});
 try{
 const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});
 const j=await r.json().catch(()=>({ok:false}));
 if(r.ok&&j.ok){card.classList.add('done');f.reset();(document.getElementById('sent') as HTMLElement).focus();return}
 if(r.status===422&&j.errors){show(j.errors);st.textContent='Please correct the highlighted fields.'}
 else if(r.status===429){st.textContent='Too many messages from this connection. Please try again later.'}
-else{st.textContent='Your message could not be sent. Please try again.'}
-}catch{st.textContent='Your message could not be sent. Please try again.'}
-btn.disabled=false;lab.textContent='Send enquiry';
+else{st.textContent='We couldn’t submit your enquiry. Please review your details and try again.'}
+}catch{st.textContent='We couldn’t submit your enquiry. Please review your details and try again.'}
+btn.disabled=false;lab.textContent='Submit enquiry';
 });
 </script>
 </Base>
