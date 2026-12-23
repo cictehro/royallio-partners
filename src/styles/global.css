@@ -78,7 +78,7 @@ body:has(.menu[open]){overflow:hidden}
 .view .body{grid-column:7/13}
 .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);margin-bottom:var(--s6)}
 .sh h2{max-width:18ch}
-.cap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,5fr);gap:var(--s5);padding:var(--s6) 0;border-top:1px solid var(--line);align-items:center}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s5);padding:var(--s6) 0;border-top:1px solid var(--line);align-items:center}
 .cap:last-child{border-bottom:1px solid var(--line)}
 .cap .num{font-family:var(--serif);font-size:1.25rem;color:var(--olive);margin:0 0 var(--s2)}
 .cap h3{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.4vw,3.1rem);line-height:1.05;margin:0}
@@ -364,3 +364,7 @@ body{font-size:1rem}
 .dx>div:first-child{padding-bottom:calc(var(--s7) + var(--s5))}
 #dx-sec{padding-bottom:var(--s5)}
 @media (max-width:1024px){.dx>div:first-child{padding-bottom:0}#dx-sec{padding-bottom:var(--sec)}}
+.qa>div>div p+p{margin-top:var(--s2)}
+.qa .cost{color:var(--olive)}
+.chain p.op{margin-top:var(--s3);font-size:.9375rem;color:var(--sage)}
+.split .qa>div{grid-template-columns:1fr;gap:var(--s2)}

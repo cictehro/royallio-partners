@@ -1,8 +1,0 @@
----
-import {Image} from 'astro:assets';
-import ArrowLink from './ArrowLink.astro';
-const {entry,reverse=false}=Astro.props;
-const d=entry.data;
-const href=`/work/${entry.id}`;
----
-<div class={reverse?'pf r':'pf'}><figure><a class="fig" href={href} tabindex="-1" aria-hidden="true"><Image class="shot" src={d.cover} alt="" widths={[640,960,1400,1920]} sizes="(max-width: 1024px) 100vw, 800px" loading="lazy"/></a></figure><div class="tx"><p class="cat">{d.category}{d.status?` · ${d.status}`:''}</p><h3 class="pt"><a href={href}>{d.title}</a></h3><p>{d.summary}</p>{d.capabilities.length>0&&<p class="capline">{d.capabilities.join(' · ')}</p>}<ArrowLink href={href}>View project</ArrowLink></div></div>
