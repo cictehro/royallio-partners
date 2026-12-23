@@ -349,3 +349,18 @@ body{font-size:1rem}
 .cmp-note{margin:var(--s4) 0 0;max-width:62ch}
 .legend{margin:0 0 var(--s6);max-width:62ch;font-size:.9375rem}
 @media (max-width:900px){.cmp{grid-template-columns:1fr;gap:0}.cmp .h{display:none}.cmp .k{padding-bottom:0;border-top:1px solid var(--line)}.cmp .a,.cmp .b{border-top:0;padding:var(--s1) 0}.cmp .a::before{content:"Bought separately: ";font-weight:600}.cmp .b::before{content:"Connected approach: ";font-weight:600}}
+.dx-panel{position:sticky;top:var(--s5)}
+@media (max-width:1024px),(max-height:680px){.dx-panel{position:static}}
+.dx-panel{padding:clamp(20px,2.4vw,32px);min-height:0;max-height:calc(100svh - var(--s6));overflow:auto;overscroll-behavior:contain}
+.dx-panel h3{font-size:clamp(1.5rem,2vw,1.85rem);margin:0 0 var(--s2)}
+.dx-panel h4{margin:var(--s2) 0 6px}
+.dx-panel p{font-size:1rem;line-height:1.55}
+.dx-panel .label{margin-bottom:var(--s1)}
+.dx-panel .cta{margin-top:var(--s3)}
+.dx-note{font-size:.8125rem;margin:var(--s2) 0 0}
+.dx-hint{font-size:1.6rem}
+.dx-panel:not(.has){min-height:240px}
+@media (max-width:1024px),(max-height:520px){.dx-panel{position:static;max-height:none}}
+.dx>div:first-child{padding-bottom:calc(var(--s7) + var(--s5))}
+#dx-sec{padding-bottom:var(--s5)}
+@media (max-width:1024px){.dx>div:first-child{padding-bottom:0}#dx-sec{padding-bottom:var(--sec)}}
