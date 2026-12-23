@@ -1,22 +1,19 @@
 ---
 import {Image} from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import Cta from '../components/Cta.astro';
-import ArrowLink from '../components/ArrowLink.astro';
 import Arrow from '../components/Arrow.astro';
 import mountains from '../assets/photo/mountains.jpg';
 ---
-<Base title="About | Royallio Partners" description="Royallio Partners diagnoses where growth is being held back and connects strategy, marketing, digital experiences and technology into one plan.">
-<section class="page"><div class="w"><p class="label">About</p><h1>Growth needs more than <em>activity.</em></h1></div></section>
-<section class="ph-band"><Image class="bg" style="object-position:50% 24%" src={mountains} alt="" widths={[960,1440,1920]} sizes="100vw" loading="lazy"/><div class="w"><p class="label">Why we exist</p><h2>Growth gets lost between <em>the pieces.</em></h2></div></section>
-<section><div class="w split"><div><p class="label">How we think</p><h2>Five ideas we <em>work from.</em></h2></div><div class="rows">
-<div><span class="n">01</span><div><h3>Understand the commercial objective</h3><p>Before any channel or tool is chosen, we agree what the business is trying to achieve.</p></div></div>
-<div><span class="n">02</span><div><h3>Identify the real constraint</h3><p>The solution a business asks for is often right. Sometimes the limit is somewhere else. We check.</p></div></div>
-<div><span class="n">03</span><div><h3>Connect capabilities intelligently</h3><p>Marketing, design and technology are chosen and ordered so that they work together.</p></div></div>
-<div><span class="n">04</span><div><h3>Deliver with purpose</h3><p>Every piece of work has a reason that traces back to the objective.</p></div></div>
-<div><span class="n">05</span><div><h3>Measure and improve</h3><p>We agree the measures at the start and keep improving what is live.</p></div></div>
+<Base title="About | Royallio Partners" description="We are a digital growth agency working across marketing, websites and technology.">
+<section class="page"><div class="w"><p class="label">About us</p><h1>Good work starts with understanding your <em>business.</em></h1><p class="lede">We are a digital growth agency working across marketing, websites and technology. Our approach is simple: understand what a business needs, find the right way forward and do the work well.</p></div></section>
+<section class="ph-band"><Image class="bg" style="object-position:50% 24%" src={mountains} alt="" widths={[960,1440,1920]} sizes="100vw" loading="lazy"/><div class="w"><p class="label">Why we exist</p><h2>Businesses need more than scattered <em>digital services.</em></h2><p class="lede" style="margin-top:var(--s4)">Marketing, websites and technology should support the same business goals. We bring these capabilities together so the work has a clear purpose.</p></div></section>
+<section><div class="w split"><div><h2>What we <em>believe.</em></h2></div><div class="rows">
+<div><span class="n">01</span><div><h3>Understand first.</h3><p>We listen before making recommendations.</p></div></div>
+<div><span class="n">02</span><div><h3>Solve the right problem.</h3><p>We look beyond the first request to understand what will actually help.</p></div></div>
+<div><span class="n">03</span><div><h3>Keep things simple.</h3><p>We focus on the work that matters instead of adding unnecessary services.</p></div></div>
+<div><span class="n">04</span><div><h3>Do the work properly.</h3><p>We care about the details, the experience and the quality of what we deliver.</p></div></div>
+<div><span class="n">05</span><div><h3>Keep improving.</h3><p>We review what is working and make changes where needed.</p></div></div>
 </div></div></section>
-<section class="pale"><div class="w split"><div><p class="label">Leadership</p><h2>The person <em>behind it.</em></h2></div><div class="prose"><p style="font-family:var(--serif);font-size:clamp(2rem,3.4vw,3rem);line-height:1.05;margin-bottom:var(--s1)">Erick Ochieng</p><p class="cat" style="margin-bottom:var(--s3)">CEO</p><p>Erick leads Royallio Partners and is accountable for the company’s direction and for the quality of what it delivers. The company is at an early stage, and it works the way it asks clients to work: with a clear objective, in writing, and with progress measured.</p></div></div></section>
-<section class="dark"><div class="w split"><div><p class="label">Where we are</p><h2>The team we are <em>building.</em></h2></div><div class="prose"><p class="lede">Royallio Partners is at an early stage. We are building toward an in-house team that covers marketing, design and technology, so that clients deal with one accountable group and not a chain of suppliers.</p><p>Until then, we are open about what we do ourselves and what we bring in, and we agree it with you before work starts.</p></div></div></section>
-<Cta/>
+<section class="pale"><div class="w split"><div><h2><em>Leadership.</em></h2></div><div class="prose"><p style="font-family:var(--serif);font-size:clamp(2rem,3.4vw,3rem);line-height:1.05;margin-bottom:var(--s1)">Erick Ochieng</p><p class="cat" style="margin-bottom:var(--s3)">CEO</p><p>Royallio Partners is led by Erick Ochieng. He sets the company’s direction and is accountable for the work it takes on.</p></div></div></section>
+<section class="dark"><div class="w split"><div><p class="label">Where we are</p><h2>Building a company around <em>good work.</em></h2></div><div class="prose"><p class="lede">We are building an in-house team across marketing, design and technology. For each project, we make clear who is responsible for the work and how it will be delivered.</p><div class="cta" style="margin-top:var(--s4)"><a class="btn" href="/contact">Talk to us<Arrow/></a></div></div></div></section>
 </Base>
