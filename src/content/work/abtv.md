@@ -25,4 +25,6 @@ details:
     alt: "abtv: interface detail"
 ---
 
-We designed and built a directory with three ways in: a personalised view, a country list and an alphabetical channel list.
+The directory is organised three ways: a personalised For you view, a full country list and an alphabetical channel list. Channels also filter by category, from news and sports to documentaries, education and webcams.
+
+Search runs across all of it, and a continue watching row brings viewers back to where they left off.

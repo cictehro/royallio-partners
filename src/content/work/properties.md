@@ -24,4 +24,6 @@ details:
     alt: "Royallio Properties: interface detail"
 ---
 
-We designed and built a property site that leads with large photography and takes visitors to residences, heritage and enquiry pages. They can also pick their currency and language.
+The site opens on a statement of standard and large property photography, with navigation to residences, heritage and enquiry.
+
+Visitors can switch currency and language, and a figures strip summarises the portfolio at a glance.

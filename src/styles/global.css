@@ -364,7 +364,4 @@ body{font-size:1rem}
 .dx>div:first-child{padding-bottom:calc(var(--s7) + var(--s5))}
 #dx-sec{padding-bottom:var(--s5)}
 @media (max-width:1024px){.dx>div:first-child{padding-bottom:0}#dx-sec{padding-bottom:var(--sec)}}
-.qa>div>div p+p{margin-top:var(--s2)}
-.qa .cost{color:var(--olive)}
-.chain p.op{margin-top:var(--s3);font-size:.9375rem;color:var(--sage)}
 .split .qa>div{grid-template-columns:1fr;gap:var(--s2)}

@@ -24,4 +24,6 @@ details:
     alt: "Passe: interface detail"
 ---
 
-We built a search that shows each passport’s rank, mobility score and a world map coloured by visa requirement, plus a side-by-side comparison.
+Visitors search for their passport and see its rank, mobility score and a world map coloured by visa requirement. A destinations list shows the requirement for each country.
+
+The index also ranks the top passports, compares two passports side by side, and lists citizenship and residency by investment programmes.

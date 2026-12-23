@@ -23,4 +23,6 @@ details:
     alt: "Translate: interface detail"
 ---
 
-We designed and built the workspace: text goes in on the left, the translation appears on the right, with a swap control between them.
+Text goes in on the left and the translation appears on the right, with a swap control between the two languages.
+
+Paste and detect shortcuts sit under the input, and the design keeps a utility feeling like a considered product.

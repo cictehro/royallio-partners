@@ -28,4 +28,8 @@ details:
     alt: "Royallio Financial Intelligence: interface detail"
 ---
 
-We built a markets panel covering Nairobi, Johannesburg, Cairo and Lagos, and a screener that filters by exchange, sector, size, price to earnings and dividend.
+A live ticker runs across the top of the site. The hero panel lists index levels for Nairobi, Johannesburg, Cairo and Lagos, alongside Bitcoin and gold, with an AI signal line beneath.
+
+The screener filters securities by exchange, sector, market capitalisation, price to earnings and dividend. Results show price, change, market capitalisation, sector, a buy, hold, watch or sell signal, and a trend line for each security.
+
+The interface is offered in six languages: English, French, Swahili, Arabic, Portuguese and Hausa.

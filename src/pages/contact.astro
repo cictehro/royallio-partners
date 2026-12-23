@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Arrow from '../components/Arrow.astro';
 ---
-<Base title="Contact | Royallio Partners" description="Tell us about your business, what you want to achieve and what’s getting in the way.">
+<Base title="Contact | Royallio Partners" description="Tell us about your business, what you’re trying to achieve and what’s getting in the way.">
 <section class="page"><div class="w contact"><div><p class="label">Let’s talk</p><h1>Tell us what you’d like to <em>improve.</em></h1><p class="lede">Tell us about your business, what you’re trying to achieve and what’s getting in the way. We’ll read your message and get back to you.</p>
 <p class="label" style="margin-top:var(--s6)">What happens next</p>
 <ol class="after"><li><span class="n">01</span><p><strong>We read your message.</strong><br>We’ll review what you’ve shared and contact you by email.</p></li><li><span class="n">02</span><p><strong>We talk.</strong><br>We’ll discuss your business, your goals and what you need.</p></li><li><span class="n">03</span><p><strong>We make a plan.</strong><br>If there’s a good fit, we’ll explain what we recommend and provide a written scope and price.</p></li></ol></div>
@@ -50,7 +50,7 @@ const e:Record<string,string>={};
 const g=(k:string)=>String(d.get(k)||'').trim();
 if(g('name').length<2)e.name='Enter your name.';
 if(!EMAIL.test(g('email')))e.email='Enter a valid email address.';
-if(g('business').length<2)e.business='Enter your business name.';
+if(g('business').length<2)e.business='Tell us the business you represent.';
 if(g('goal').length<10)e.goal='Tell us a little more, at least 10 characters.';
 if(d.get('consent')!=='yes')e.consent='Please confirm to continue.';
 return e;

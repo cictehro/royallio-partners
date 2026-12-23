@@ -23,4 +23,6 @@ details:
     alt: "PromptPlaybook: interface detail"
 ---
 
-We designed and built the landing page and library entry point, with a short explanation of how the platform works and a switch between light and dark.
+The landing page leads with a bold serif headline, a library entry point and a short explanation of how the platform works.
+
+It summarises its catalogue by titles, genres and languages, and offers a theme toggle between light and dark.

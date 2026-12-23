@@ -26,4 +26,6 @@ details:
     alt: "CMPS: interface detail"
 ---
 
-We designed and built a storefront with search across all products or one category, a promotions carousel and quick links to the wishlist, cart and order tracking.
+A top bar states shipping coverage and the free shipping threshold. Search works across all products or within a category, beside the wishlist, cart, order tracking and sell-with-us links.
+
+A hero carousel promotes featured products, and a category row covers smartphones, laptops, audio, tablets, TVs, monitors, cameras, gaming, wearables, smart home, accessories and networking.

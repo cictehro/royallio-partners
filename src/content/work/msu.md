@@ -24,4 +24,6 @@ details:
     alt: "MSU Joint: interface detail"
 ---
 
-We built a simple flow: browse products, contact the seller by WhatsApp or phone, then meet and exchange.
+Products are grouped into electronics, phones, accommodation, clothing and other, with featured listings priced in Kenyan shillings.
+
+The flow is three steps: browse products, contact the seller directly, then meet and exchange. A call to action invites students to become sellers.

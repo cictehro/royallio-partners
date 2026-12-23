@@ -25,4 +25,6 @@ details:
     alt: "Joy Leather: interface detail"
 ---
 
-We built a store where customers browse business, school, casual, boots, sandals, women’s and kids’ shoes. The contact page opens WhatsApp with the message ready to send.
+Customers browse by category: business, school, casual, boots, sandals, women and kids. The contact page asks what the message is about (a pair of shoes, an order or payment, sizing, or a visit) and opens WhatsApp with the message ready to send.
+
+Opening hours show whether the shop is open right now, so a visitor knows when to expect an answer.

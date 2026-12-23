@@ -25,4 +25,6 @@ details:
     alt: "Marble: interface detail"
 ---
 
-We designed and built a workspace with a dashboard, a marketplace of agents for sales, support, HR, legal and finance, and a team page with invitations and roles.
+Marble gives each workspace a dashboard of active agents and usage, a marketplace of ready-made agents for sales, support, HR, legal and finance, and a team page where members are invited with defined roles.
+
+Sign-in, account creation and a help centre with frequently asked questions complete the product.
