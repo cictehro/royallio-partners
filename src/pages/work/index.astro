@@ -7,7 +7,7 @@ const all=(await getCollection('work')).sort((a,b)=>a.data.order-b.data.order);
 const cats=['Websites','E-commerce','Digital platforms','Software and applications','Automation and technology'];
 ---
 <Base title="Work | Royallio Partners" description="Business websites, online stores and digital products designed and developed by Royallio Partners.">
-<section class="page"><div class="w"><p class="label">Our work</p><h1>Websites and digital products <em>we’ve built.</em></h1><p class="lede">Take a look at our projects. You’ll find business websites, online stores and digital products we’ve designed and developed.</p><p class="legend" style="margin-top:var(--s4)">Client projects and independent projects are clearly labelled.</p></div></section>
+<section class="page"><div class="w"><p class="label">Our work</p><h1>Websites and digital products we’ve built.</h1><p class="lede">Take a look at our projects. You’ll find business websites, online stores and digital products we’ve designed and developed.</p><p class="legend" style="margin-top:var(--s4)">Client projects and independent projects are clearly labelled.</p></div></section>
 <section class="tight" style="padding-top:0"><div class="w"><div class="filters" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true" data-f="all">All</button>{cats.map(c=><button type="button" aria-pressed="false" data-f={c}>{c}</button>)}</div>
 <div class="pgrid" id="pg">{all.map(e=><Card entry={e}/>)}</div>
 <div class="empty" id="empty" hidden><h3>No projects in this category yet.</h3><p>Choose another category, or see everything.</p><button class="btn sm" type="button" id="reset">Show all projects</button></div></div></section>
