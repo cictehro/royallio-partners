@@ -1,9 +1,10 @@
 ---
+import Logo from './Logo.astro';
 import ArrowLink from './ArrowLink.astro';
 const year=new Date().getFullYear();
 ---
 <footer><div class="w"><div class="fgrid">
-<div><a class="logo" href="/">Royallio Partners</a><p class="fdesc">Your global partner in brand growth and customer acquisition.</p></div>
+<div><a class="logo" href="/"><Logo/></a><p class="fdesc">Your global partner in brand growth and customer acquisition.</p></div>
 <div><h4>Navigate</h4><ul><li><a href="/services">Services</a></li><li><a href="/work">Work</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul></div>
 <div><h4>Services</h4><ul><li><a href="/services#discovered">Brand Growth &amp; Marketing</a></li><li><a href="/services#customers">Websites &amp; Digital Experiences</a></li><li><a href="/services#growth">Technology &amp; Business Automation</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><ArrowLink href="/contact">Start a conversation</ArrowLink></li></ul></div>
