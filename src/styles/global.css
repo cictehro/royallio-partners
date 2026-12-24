@@ -43,7 +43,7 @@ section{padding:var(--sec) 0}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s3)}
 .hd .w{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding-top:var(--s3);padding-bottom:var(--s3)}
 .hd.over{position:absolute;inset:0 0 auto;z-index:5}
-.logo{display:block;width:133px;flex:none}.logo svg{display:block;width:100%;height:auto}
+.logo{display:block;width:125px;flex:none}.logo svg{display:block;width:100%;height:auto}
 .dnav{display:flex;align-items:center;gap:var(--s1)}
 .dnav a:not(.btn){display:inline-flex;align-items:center;padding:9px 14px;border-radius:999px;font-weight:500;font-size:.9rem;color:var(--olive);transition:color var(--t) var(--ease),background-color var(--t) var(--ease)}
 .dnav a:not(.btn):hover{color:var(--forest);background:rgb(165 174 157/.4)}
@@ -130,7 +130,7 @@ body:has(.menu[open]){overflow:hidden}
 .pledge p{margin:0;font-size:.9375rem;max-width:30ch}
 footer{background:var(--ink);color:var(--bg);padding:clamp(64px,7vw,104px) 0 var(--s4)}
 .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--s5)}
-footer .logo{width:159px;margin-bottom:var(--s3);--logo-mark:var(--bg);--logo-word:var(--bg)}
+footer .logo{width:149px;margin-bottom:var(--s3);--logo-mark:var(--bg);--logo-word:var(--bg)}
 .fdesc{max-width:34ch;margin:0;font-size:1rem}
 footer h4{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:0 0 var(--s3);color:var(--sage)}
 footer li{margin:0 0 var(--s2)}
