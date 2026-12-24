@@ -19,6 +19,7 @@ const ld={'@context':'https://schema.org','@graph':[{'@type':'ProfessionalServic
 <meta property="og:type" content="website"><meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={url}><meta property="og:site_name" content="Royallio Partners">
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
 <script is:inline>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head><body><Header overlay={overlay}/><main><slot/></main><Footer/>
 <script>
 const els=document.querySelectorAll('section:not(.hero) h2,.cap,.pf,.card,.rows>div,.steps>div,.dv,.view .body,.topics li');
