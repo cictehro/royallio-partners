@@ -129,7 +129,7 @@ body:has(.menu[open]){overflow:hidden}
 .pledge{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin-top:clamp(56px,7vw,104px);padding-top:var(--s4);border-top:1px solid var(--line-d)}
 .pledge p{margin:0;font-size:.9375rem;max-width:30ch}
 footer{background:var(--ink);color:var(--bg);padding:clamp(64px,7vw,104px) 0 var(--s4)}
-.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--s5)}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--s5)}
 footer .logo{width:149px;margin-bottom:var(--s3);--logo-mark:var(--bg);--logo-word:var(--bg)}
 .fdesc{max-width:34ch;margin:0;font-size:1rem}
 footer h4{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:0 0 var(--s3);color:var(--sage)}
