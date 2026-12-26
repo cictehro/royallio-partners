@@ -41,4 +41,26 @@ import mountains from '../assets/photo/mountains.jpg';
 <details><summary><h3>What happens after an initial enquiry?</h3></summary><p>We review your requirements, arrange a conversation where appropriate and establish a suitable way forward.</p></details>
 </div></div></section>
 <Cta/>
+<script>
+const all=Array.from(document.querySelectorAll<HTMLDetailsElement>('.faq details'));
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+function set(d:HTMLDetailsElement,open:boolean){
+const from=d.offsetHeight;
+d.getAnimations().forEach(a=>a.cancel());
+d.dataset.open=String(open);
+if(open)d.open=true;
+const shut=d.querySelector('summary')!.offsetHeight+d.offsetHeight-d.clientHeight;
+const to=open?d.offsetHeight:shut;
+if(still.matches){d.open=open;return}
+d.style.overflow='hidden';
+const a=d.animate({height:[from+'px',to+'px']},{duration:320,easing:'cubic-bezier(.4,0,.2,1)'});
+a.onfinish=()=>{d.open=open;d.style.overflow=''};
+}
+all.forEach(d=>d.querySelector('summary')!.addEventListener('click',e=>{
+e.preventDefault();
+const open=d.dataset.open!=='true';
+if(open)all.forEach(o=>{if(o!==d&&o.dataset.open==='true')set(o,false)});
+set(d,open);
+}));
+</script>
 </Base>
