@@ -436,7 +436,7 @@ footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:transl
 .faq summary h3{margin:0}
 .faq summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--olive)}
 .faq details[open]:not([data-open="false"]) summary::after{content:"−"}
-.faq summary:hover{color:var(--olive)}
+.faq summary:hover{color:var(--forest)}.faq summary:hover::after{color:var(--forest)}
 .faq details{display:flow-root}.faq details p{margin:0;padding-bottom:var(--s3)}
 @media (max-width:900px){.hero h1,.hero .lede{position:relative;top:30px}.hero .hfoot .cta{position:relative;top:clamp(0px,calc(100svh - 540px),75px)}}
 .faq{overflow-anchor:none;align-content:start}
