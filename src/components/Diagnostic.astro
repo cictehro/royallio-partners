@@ -26,9 +26,7 @@ ps.forEach(p=>p.classList.toggle('on',p.dataset.k===b.dataset.k));
 panel.classList.add('has');
 document.getElementById('dx')!.classList.add('sel');
 track('diagnostic_select',{area:b.dataset.k!});
-panel.scrollTop=0;
 if(focus)b.focus();
-if(window.innerWidth<=1024&&!matchMedia('(prefers-reduced-motion: reduce)').matches)panel.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 opts.forEach((b,i)=>{
 b.tabIndex=i===0?0:-1;
