@@ -423,3 +423,4 @@ footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:transl
 @media (max-width:900px){footer{padding-top:var(--s6)}footer .fgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s4) var(--s3)}footer .fgrid>div:first-child{grid-column:1/-1}footer h4{margin-bottom:var(--s1)}footer li{margin:0 0 6px}footer li a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;line-height:1.35}footer .fbase{margin-top:var(--s4)}footer .fbase a{min-height:44px;display:inline-flex;align-items:center}}
 .menu[open] summary::before{top:calc(50% - 1px);right:0}
 .menu[open] summary::after{margin:0}
+.dx-opts button[aria-checked="true"],.dx-opts button[aria-checked="true"]:hover{background:var(--forest);color:var(--bg);border-color:var(--forest)}
