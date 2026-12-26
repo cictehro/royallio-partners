@@ -428,4 +428,4 @@ footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:transl
 .js .dx-panel .dxp.on{visibility:visible}
 .dx-main{flex:1}
 @media (max-width:900px){.hero .w{justify-content:center;padding-bottom:100px}footer .fgrid>div:first-child{margin-bottom:var(--s4)}}
-@media (min-width:901px){.hero h1{margin-top:min(200px,22vh)}}
+@media (min-width:901px){.hero h1{margin-top:min(100px,11vh)}}
