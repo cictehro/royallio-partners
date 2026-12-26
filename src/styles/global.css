@@ -420,6 +420,6 @@ html:has(.menu[open]){overflow:hidden}
 @media (prefers-reduced-motion:reduce){.menu[open] .sheet>*{animation:none}}
 footer a{display:inline-block;transition:color var(--t) var(--ease),transform var(--t) var(--ease)}
 footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:translateX(3px)}
-@media (max-width:900px){footer{padding-top:var(--s6)}footer .fgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s4) var(--s3)}footer .fgrid>div:first-child{grid-column:1/-1}footer h4{margin-bottom:var(--s1)}footer li{margin:0}footer li a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;line-height:1.35}footer .fbase{margin-top:var(--s4)}footer .fbase a{min-height:44px;display:inline-flex;align-items:center}}
+@media (max-width:900px){footer{padding-top:var(--s6)}footer .fgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s4) var(--s3)}footer .fgrid>div:first-child{grid-column:1/-1}footer h4{margin-bottom:var(--s1)}footer li{margin:0 0 6px}footer li a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;line-height:1.35}footer .fbase{margin-top:var(--s4)}footer .fbase a{min-height:44px;display:inline-flex;align-items:center}}
 .menu[open] summary::before{top:calc(50% - 1px);right:0}
 .menu[open] summary::after{margin:0}
