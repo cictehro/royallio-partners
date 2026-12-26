@@ -56,6 +56,22 @@ d.style.overflow='hidden';
 const a=d.animate({height:[from+'px',to+'px']},{duration:320,easing:'cubic-bezier(.4,0,.2,1)'});
 a.onfinish=()=>{d.open=open;d.style.overflow=''};
 }
+const list=document.querySelector<HTMLElement>('.faq')!;
+let width=0;
+function reserve(){
+if(list.clientWidth===width)return;
+width=list.clientWidth;
+list.style.minHeight='';
+const was=all.map(d=>d.open);
+all.forEach(d=>{d.getAnimations().forEach(x=>x.cancel());d.style.overflow='';d.open=false});
+const shut=list.offsetHeight;
+const extra=Math.max(...all.map(d=>{const h=d.offsetHeight;d.open=true;const g=d.offsetHeight-h;d.open=false;return g}));
+all.forEach((d,i)=>d.open=d.dataset.open?d.dataset.open==='true':was[i]);
+list.style.minHeight=shut+extra+'px';
+}
+reserve();
+document.fonts.ready.then(()=>{width=0;reserve()});
+addEventListener('resize',reserve);
 all.forEach(d=>d.querySelector('summary')!.addEventListener('click',e=>{
 e.preventDefault();
 const open=d.dataset.open!=='true';
