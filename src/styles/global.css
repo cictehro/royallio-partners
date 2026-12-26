@@ -53,11 +53,8 @@ section{padding:var(--sec) 0}
 .menu{display:none}
 .menu summary{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;font-weight:600;font-size:.9375rem;min-height:44px}
 .menu summary::-webkit-details-marker{display:none}
-.menu .mc{display:none}
 .menu summary::after{content:"";width:22px;height:2px;background:currentColor;box-shadow:0 7px currentColor,0 -7px currentColor;transition:box-shadow var(--t) var(--ease),transform var(--t) var(--ease)}
 .menu[open] summary{position:fixed;top:var(--s3);right:var(--gut);z-index:31;color:var(--bg)}
-.menu[open] .mo{display:none}
-.menu[open] .mc{display:inline}
 .menu[open] summary::after{box-shadow:none;transform:rotate(45deg)}
 .menu[open] summary::before{content:"";position:absolute;right:0;width:22px;height:2px;background:currentColor;transform:rotate(-45deg)}
 .menu .sheet{position:fixed;inset:0;z-index:30;display:none;flex-direction:column;justify-content:center;gap:var(--s1);padding:96px var(--gut) var(--s5);background:var(--forest);color:var(--bg)}
@@ -440,3 +437,4 @@ footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:transl
 .faq details{display:flow-root}.faq details p{margin:0;padding-bottom:var(--s3)}
 @media (max-width:900px){.hero h1,.hero .lede{position:relative;top:30px}.hero .hfoot .cta{position:relative;top:clamp(0px,calc(100svh - 540px),75px)}}
 .faq{overflow-anchor:none;align-content:start}
+.menu summary{width:44px;justify-content:flex-end;gap:0}
