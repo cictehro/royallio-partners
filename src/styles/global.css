@@ -51,12 +51,14 @@ section{padding:var(--sec) 0}
 .dnav a[aria-current]::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;margin-right:8px}
 .dnav .btn{margin-left:var(--s2)}
 .menu{display:none}
-.menu summary{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;font-weight:600;font-size:.9375rem;min-height:44px}
+.menu summary{position:relative;width:44px;height:44px;margin-right:-11px;list-style:none;cursor:pointer}
 .menu summary::-webkit-details-marker{display:none}
-.menu summary::after{content:"";width:22px;height:2px;background:currentColor;box-shadow:0 7px currentColor,0 -7px currentColor;transition:box-shadow var(--t) var(--ease),transform var(--t) var(--ease)}
+.menu summary::before,.menu summary::after{content:"";position:absolute;top:50%;left:50%;width:22px;height:2px;margin:-1px 0 0 -11px;background:currentColor;transition:transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.menu summary::before{transform:translateY(0);box-shadow:0 -7px currentColor}
+.menu summary::after{box-shadow:0 7px currentColor}
 .menu[open] summary{position:fixed;top:var(--s3);right:var(--gut);z-index:31;color:var(--bg)}
-.menu[open] summary::after{box-shadow:none;transform:rotate(45deg)}
-.menu[open] summary::before{content:"";position:absolute;right:0;width:22px;height:2px;background:currentColor;transform:rotate(-45deg)}
+.menu[open] summary::before{transform:rotate(-45deg);box-shadow:none}
+.menu[open] summary::after{transform:rotate(45deg);box-shadow:none}
 .menu .sheet{position:fixed;inset:0;z-index:30;display:none;flex-direction:column;justify-content:center;gap:var(--s1);padding:96px var(--gut) var(--s5);background:var(--forest);color:var(--bg)}
 .menu[open] .sheet{display:flex}
 .sheet a:not(.btn){font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,7.6vw,2.5rem);line-height:1.15;padding:6px 0;transition:color var(--t) var(--ease)}
@@ -411,13 +413,10 @@ html:has(.menu[open]){overflow:hidden}
 .menu[open] .sheet>:nth-child(2){animation-delay:.04s}.menu[open] .sheet>:nth-child(3){animation-delay:.08s}.menu[open] .sheet>:nth-child(4){animation-delay:.12s}
 .hd:has(.menu[open]){z-index:40}
 .hd:has(.menu[open]) .logo{position:relative;z-index:31;--logo-mark:var(--bg);--logo-word:var(--bg)}
-.menu[open] summary{color:var(--bg)}
 @media (prefers-reduced-motion:reduce){.menu[open] .sheet>*{animation:none}}
 footer a{display:inline-block;transition:color var(--t) var(--ease),transform var(--t) var(--ease)}
 footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:translateX(1px)}
 @media (max-width:900px){footer{padding-top:var(--s6)}footer .fgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:var(--s4) var(--s3)}footer .fgrid>div:first-child{grid-column:1/-1}footer h4{margin-bottom:var(--s1)}footer li{margin:0 0 6px}footer li a{display:flex;align-items:center;min-height:44px;font-size:.9375rem;line-height:1.35}footer .fbase{margin-top:var(--s4)}footer .fbase a{min-height:44px;display:inline-flex;align-items:center}}
-.menu[open] summary::before{top:calc(50% - 1px);right:0}
-.menu[open] summary::after{margin:0}
 .dx-opts button[aria-checked="true"],.dx-opts button[aria-checked="true"]:hover{background:var(--forest);color:var(--bg);border-color:var(--forest)}
 .dx-panel{position:static;max-height:none;overflow:clip}
 .js .dx-panel.has{display:grid}
@@ -437,4 +436,3 @@ footer a:not(.logo):is(:hover,:focus-visible){color:var(--sage);transform:transl
 .faq details{display:flow-root}.faq details p{margin:0;padding-bottom:var(--s3)}
 @media (max-width:900px){.hero h1,.hero .lede{position:relative;top:30px}.hero .hfoot .cta{position:relative;top:clamp(0px,calc(100svh - 540px),75px)}}
 .faq{overflow-anchor:none;align-content:start}
-.menu summary{width:44px;justify-content:flex-end;gap:0}
