@@ -6,4 +6,9 @@ const items=[['/services','Services'],['/about','About'],['/contact','Contact']]
 ---
 <header class={overlay?'hd over':'hd'}><div class="w"><a class="logo" href="/"><Logo/></a>
 <nav class="dnav" aria-label="Main">{items.map(([h,t])=><a href={h} aria-current={p.startsWith(h)?'page':undefined}>{t}</a>)}<a class="btn sm" href="/contact">Let’s talk</a></nav>
-<details class="menu"><summary><span class="mo">Menu</span><span class="mc">Close</span></summary><div class="sheet">{items.map(([h,t])=><a href={h}>{t}</a>)}<a class="btn" href="/contact">Let’s talk</a></div></details></div></header>
+<details class="menu"><summary><span class="mo">Menu</span><span class="mc">Close</span></summary><div class="sheet">{items.map(([h,t])=><a href={h} aria-current={p.startsWith(h)?'page':undefined}>{t}</a>)}<a class="btn" href="/contact">Let’s talk</a></div></details></div></header>
+<script>
+const m=document.querySelector<HTMLDetailsElement>('.menu');
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m?.open){m.open=false;m.querySelector('summary')!.focus()}});
+m?.addEventListener('click',e=>{if((e.target as Element).closest('a'))m.open=false});
+</script>

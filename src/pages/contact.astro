@@ -22,6 +22,7 @@ import Arrow from '../components/Arrow.astro';
 </form>
 <div class="sent" id="sent" tabindex="-1"><h2>Thank you for contacting Royallio Partners. Your enquiry has been received.</h2><p>Our team will review your submission and contact you using the details provided.</p></div></div></div></section>
 <script>
+import {track} from '@vercel/analytics';
 const f=document.getElementById('cf') as HTMLFormElement;
 const st=document.getElementById('status') as HTMLElement;
 const card=document.getElementById('fcard') as HTMLElement;
@@ -31,6 +32,7 @@ const lab=btn.querySelector('span') as HTMLElement;
 const topic=new URLSearchParams(location.search).get('topic');
 const map:Record<string,string>={find:'Brand strategy and marketing',audience:'Brand strategy and marketing',offer:'Brand strategy and marketing',convert:'Website design and development',followup:'Technology and automation',connect:'Technology and automation',focus:'Multiple services'};
 if(topic&&map[topic])(f.elements.namedItem('area') as HTMLSelectElement).value=map[topic];
+f.addEventListener('input',e=>{const t=e.target as HTMLInputElement;t.removeAttribute('aria-invalid');document.getElementById('e-'+t.name)?.replaceChildren()});
 const EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 function show(errs:Record<string,string>){
 document.querySelectorAll('.err').forEach(e=>{e.textContent=''});
@@ -66,7 +68,7 @@ const payload:Record<string,unknown>={};
 try{
 const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});
 const j=await r.json().catch(()=>({ok:false}));
-if(r.ok&&j.ok){card.classList.add('done');f.reset();(document.getElementById('sent') as HTMLElement).focus();return}
+if(r.ok&&j.ok){card.classList.add('done');track('form_submit');f.reset();(document.getElementById('sent') as HTMLElement).focus();return}
 if(r.status===422&&j.errors){show(j.errors);st.textContent='Please correct the highlighted fields.'}
 else if(r.status===429){st.textContent='Too many messages from this connection. Please try again later.'}
 else{st.textContent='We couldn’t submit your enquiry. Please review your details and try again.'}

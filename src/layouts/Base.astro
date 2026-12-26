@@ -28,4 +28,9 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 els.forEach(e=>io.observe(e));
 }else{els.forEach(e=>e.classList.add('in'))}
 </script>
+<script>
+import {inject,track} from '@vercel/analytics';
+inject();
+document.addEventListener('click',e=>{const a=(e.target as Element).closest('a.btn');if(a)track('cta_click',{label:a.textContent!.trim(),to:a.getAttribute('href')!})});
+</script>
 </body></html>
